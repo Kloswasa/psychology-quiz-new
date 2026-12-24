@@ -59,7 +59,6 @@ export default async function ResultPage({ searchParams }: Props) {
     <>
       <TravelerResult
         title={data.title}
-        description={data.description}
         shareUrl={shareUrl}
         shareTitle={shareTitle}
         imageUrl={data.imageUrl}

@@ -183,8 +183,6 @@ function TextCarousel({
 
 export default function TravelerResult({
   title,
-  description,
-  personalityName,
   shareUrl,
   shareTitle,
   imageUrl,
@@ -196,8 +194,6 @@ export default function TravelerResult({
   trivia,
 }: {
   title: string;
-  description: string;
-  personalityName?: string;
   shareUrl: string;
   shareTitle: string;
   imageUrl?: string | null;
@@ -208,7 +204,7 @@ export default function TravelerResult({
   tips: string[];
   trivia: string[];
 }) {
-  const displayName = (personalityName ?? title).toUpperCase();
+  const displayName = title.toUpperCase();
   const bgColor = themeColor ?? '#4A90D9';
   const bgColorHover = useMemo(() => darkenHex(bgColor, 0.2), [bgColor]);
   const resultImageSrc =
@@ -298,9 +294,6 @@ export default function TravelerResult({
               />
             ) : null}
           </div>
-          {/* <p className="p-5 text-sm leading-relaxed text-neutral-900">
-            {description}
-          </p>*/}
         </section>
 
         {/* Save and Share section */}

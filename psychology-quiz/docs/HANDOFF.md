@@ -72,7 +72,7 @@ Result URLs look like `/result?type=REALISTIC`. Shared links depend on that quer
   | Conventional | The Planned Traveler |
 
 - **Mobile-first:** Viewport is locked (`maximumScale: 1`, `userScalable: false`). Safe-area insets are used (`pb-safe`, `env(safe-area-inset-bottom)`).
-- **Background audio:** `public/sounds/main-bg.mp3` starts after the first interaction on Home and continues across routes. Per-question clips are `/sounds/question-N.mp3`. The sound toggle is already in the UI (`SoundToggleButton.tsx`).
+- **Background audio:** `public/sounds/main-bg.mp3` starts after the first interaction on Home and continues across routes. Per-question clips are `/sounds/question-1.mp3` … `/sounds/question-5.mp3`. Questions 6–10 have no spoken clips. The sound toggle is already in the UI (`SoundToggleButton.tsx`).
 - **Share cards:** One PNG per type in `public/images/share/`. These images include a QR code. If the public domain changes, replace all six files.
 
 ### Share behavior (as implemented)
@@ -90,12 +90,9 @@ Result URLs look like `/result?type=REALISTIC`. Shared links depend on that quer
 
 | Purpose | Variable | Font |
 |--------|----------|------|
-| Sans | `--font-geist-sans` | Geist |
-| Mono | `--font-geist-mono` | Geist Mono |
-| Script / playful | `--font-caveat` | Caveat |
+| Sans / UI / body | `--font-inter` | Inter |
 | Display / titles | `--font-permanent-marker` | Permanent Marker |
 | Body / readable | `--font-bitter` | Bitter |
-| UI / body | `--font-inter` | Inter |
 
 **Personality theme colors** (hex, in `lib/types.ts`):
 
@@ -216,7 +213,7 @@ Media:
 - [ ] Sound toggle mutes and unmutes background and question audio
 - [ ] Background audio respects browser autoplay policies (starts after a tap)
 - [ ] All required assets exist (see `docs/ASSETS.md`)
-- [ ] Question audio: Q1–Q5 have files; Q6–Q10 currently have no files in the repo
+- [ ] Question audio: Q1–Q5 play clips; Q6–Q10 have no spoken clips
 
 Performance and stability:
 
@@ -228,7 +225,7 @@ Performance and stability:
 ## 10. Suggested next steps for the company
 
 1. Clone the repo, set `DATABASE_URL`, run migrations + seed, confirm the flow end-to-end. Follow [`OPERATIONS.md`](./OPERATIONS.md) to deploy.
-2. Confirm assets in [`ASSETS.md`](./ASSETS.md). Add `question-6.mp3` … `question-10.mp3` if those questions should have audio.
+2. Confirm assets in [`ASSETS.md`](./ASSETS.md). Questions 6–10 have no spoken clips.
 3. Review copy and partner links in `prisma/seed.ts`. Add affiliate/tracking parameters if required.
 4. Configure production (Vercel root directory `psychology-quiz`), add analytics/error tracking, and set an absolute site URL for Open Graph.
 5. If the public domain changes, regenerate the six share-card QR images.
@@ -241,7 +238,7 @@ Performance and stability:
 - No CMS, auth, analytics, or automated tests.
 - Seed-on-build wipes quiz tables on every production build.
 - `public/images/types/` is empty. Seed still points most type `imageUrl`s at `/images/types/...`. The result UI loads `/images/results/{TYPE}.png` instead.
-- Per-question audio files exist only for questions 1–5.
+- Per-question audio plays only for questions 1–5. Questions 6–10 have no spoken clips.
 - Open Graph image URLs are relative.
 - Destination recommendations are randomized (3 of the type’s list) on each result load.
 - Unused files still in the repo: `public/icons/swipe-up.svg`, `swipe-left.svg`, `sound.svg`, `mute.svg`, `public/intro/sample-surf.jpg`. Current UI does not reference them.

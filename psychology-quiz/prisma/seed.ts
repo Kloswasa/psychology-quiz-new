@@ -534,7 +534,7 @@ const questions: Array<{
     answers: [
       {
         text: 'Friendship',
-        riasecType: 'REALISTIC',
+        riasecType: 'SOCIAL',
         imageUrl: '/images/answers/q9-1.png',
       },
       {

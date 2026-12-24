@@ -60,7 +60,7 @@ Used by `HomePage.tsx`. Current files are PNG.
 |------|---------|--------|
 | `main-bg.mp3` | `BackgroundAudio.tsx` | Present. Loops after first tap on Home. |
 | `question-1.mp3` … `question-5.mp3` | Quiz page | Present |
-| `question-6.mp3` … `question-10.mp3` | Quiz page | **Missing.** The quiz still requests these paths. Playback fails quietly. |
+| `question-6.mp3` … `question-10.mp3` | — | Not used. Questions 6–10 have no spoken clips. |
 
 ---
 
@@ -170,7 +170,7 @@ Exact paths are in `prisma/seed.ts`. Keep this list in sync when adding or remov
 ## 6. Checklist
 
 - [ ] `public/sounds/main-bg.mp3` and `question-1.mp3` … `question-5.mp3`
-- [ ] Optional: add `question-6.mp3` … `question-10.mp3` if those questions should speak
+- [ ] Questions 6–10 have no spoken clips; the quiz does not request audio for them
 - [ ] Home PNGs listed in section 2
 - [ ] Intro files listed in section 3 that the UI references
 - [ ] Result heroes: `public/images/results/{TYPE}.png` for all six types

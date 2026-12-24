@@ -116,12 +116,6 @@ export function IntroPage1({ isActive = false }: IntroPage1Props) {
             />
           </motion.div>
         </div>
-        
-       
-        {/* <p className="text-sm text-[#0088ff] font-medium mt-2 text-center"
-        style={{ fontFamily: 'var(--font-bitter), sans-serif', fontWeight: '800' }}>
-          Your result will help you find the best travel experiences!
-        </p> */}
       </motion.div>
 
       {showSwipeHint && (

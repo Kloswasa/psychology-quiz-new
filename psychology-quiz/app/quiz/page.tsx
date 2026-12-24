@@ -26,12 +26,15 @@ type Question = {
   answers: Answer[];
 };
 
+/** Questions 1–5 have spoken clips. Later questions have no audio files. */
+const QUESTIONS_WITH_AUDIO = new Set([1, 2, 3, 4, 5]);
+
 /** Preload image URLs so they are cached before the quiz renders. Resolves when all load or timeout. */
 function preloadImages(urls: string[], timeoutMs = 15000): Promise<void> {
   const unique = [...new Set(urls.filter(Boolean))];
   if (unique.length === 0) return Promise.resolve();
   const loadOne = (url: string) =>
-    new Promise<void>((resolve, reject) => {
+    new Promise<void>((resolve) => {
       const img = new Image();
       const t = setTimeout(() => {
         img.onload = null;
@@ -196,6 +199,8 @@ export default function QuizPage() {
     if (!showQuiz || !soundEnabled) return;
 
     const questionNumber = current + 1;
+    if (!QUESTIONS_WITH_AUDIO.has(questionNumber)) return;
+
     const audio = new Audio(`/sounds/question-${questionNumber}.mp3`);
     audio.volume = 0.8;
 

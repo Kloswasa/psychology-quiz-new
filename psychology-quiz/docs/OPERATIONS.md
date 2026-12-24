@@ -30,7 +30,7 @@ The Git repo root is **not** the app.
 
 | Path | What it is |
 |------|------------|
-| Repo root | Leftover Next.js scaffold. Do **not** deploy this. |
+| Repo root | npm script wrapper only. Do **not** deploy this. |
 | `psychology-quiz/` | The real app. Install, build, and deploy from here. |
 | Root `package.json` | Convenience scripts that call into `psychology-quiz/`. |
 
@@ -287,13 +287,13 @@ Static files are served from `psychology-quiz/public/`. After replacing a file, 
 | Result loading art | `public/images/results/result-{TYPE}.webp`, `quiz-loading.gif` | Preloaded during the quiz |
 | Share cards | `public/images/share/*.png` | Include QR; update if the domain changes |
 | Background music | `public/sounds/main-bg.mp3` | Starts after first tap on Home |
-| Per-question audio | `public/sounds/question-N.mp3` | Quiz tries to play `question-1` … `question-10` |
+| Per-question audio | `public/sounds/question-N.mp3` | Quiz plays `question-1` … `question-5` |
 
 Full checklist: [`ASSETS.md`](./ASSETS.md).
 
 Known gaps to be aware of:
 
-- `public/sounds/` currently has `question-1.mp3` through `question-5.mp3` only. Questions 6–10 request audio files that are not in the repo. Playback fails quietly.
+- `public/sounds/` has `question-1.mp3` through `question-5.mp3`. Questions 6–10 have no spoken clips.
 - `public/images/types/` is empty. Seed still points most types at `/images/types/...`, but the result screen loads `/images/results/{TYPE}.png`.
 - Share cards include a QR code. Update all six PNGs if the public domain changes.
 
@@ -377,7 +377,7 @@ They do **not** need a committed `.env`. They copy `.env.example` locally.
 | Broken images | Path in seed/code does not match `public/` | Compare seed paths with files on disk |
 | Share preview has no image | Relative OG image URL, or crawler cannot reach the site | Use an absolute production URL; confirm share PNGs exist |
 | QR on share card goes to the wrong site | Domain changed after share images were made | Replace the six share images |
-| Audio missing on later questions | `question-6.mp3` … `question-10.mp3` are not in the repo | Add the files or remove the playback calls |
+| Audio missing on later questions | Questions 6–10 have no spoken clips | Expected. Add files and include those question numbers in `QUESTIONS_WITH_AUDIO` if they should speak |
 | Preview deploy changed live quiz copy | Preview used the production DB and seed-on-build | Separate preview DB; stop seeding on every build |
 | `prisma` / seed cannot find env | `.env` not in `psychology-quiz/` | Put `.env` next to `prisma/schema.prisma` |
 

@@ -13,8 +13,6 @@ const SWIPE_THRESHOLD = 60;
  * Example: leftPercent: PAGE_CENTER.left - 12  → 12% to the left of center.
  */
 const PAGE_CENTER = { left: 50, top: 50 } as const;
-/** Heading width as % of content area – scales with screen (e.g. 70 = 70% of content width). */
-const CENTER_HEADING_WIDTH_PERCENT = 72;
 
 type AnimationPhase =
   | 'offscreen'
@@ -144,7 +142,6 @@ const SWIPE_ZONE = {
 export function HomePage() {
   const router = useRouter();
   const touchStart = useRef({ x: 0, y: 0 });
-  const [swipeHint, setSwipeHint] = useState(false);
   const [phase, setPhase] = useState<AnimationPhase>('offscreen');
   const [swipeCompleted, setSwipeCompleted] = useState(false);
 
@@ -352,8 +349,6 @@ export function HomePage() {
             <button
               type="button"
               onClick={handleSwipeZoneClick}
-              onMouseEnter={() => setSwipeHint(true)}
-              onMouseLeave={() => setSwipeHint(false)}
               className="
                 relative overflow-hidden w-full flex flex-col items-center justify-center gap-1 rounded-2xl px-6 py-2
                 backdrop-blur-sm bg-white/85 border border-white/30

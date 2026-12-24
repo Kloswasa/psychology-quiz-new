@@ -2,7 +2,7 @@
 
 A RIASEC-based travel personality quiz (Next.js): home → intro → quiz → result, with shareable outcomes and destination recommendations.
 
-The real app lives in **`psychology-quiz/`**. The repo root is a leftover Next.js scaffold. Run install, build, and deploy from `psychology-quiz/`.
+The real app lives in **`psychology-quiz/`**. The repo root only forwards npm scripts. Run install, build, and deploy from `psychology-quiz/`.
 
 GitHub: [Kloswasa/psychology-quiz-new](https://github.com/Kloswasa/psychology-quiz-new)
 

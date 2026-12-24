@@ -1,24 +1,8 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono, Caveat, Permanent_Marker, Bitter, Inter } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Permanent_Marker, Bitter, Inter } from "next/font/google";
 import "./globals.css";
 import { BackgroundAudio } from "@/components/BackgroundAudio";
 import { SoundProvider } from "@/components/SoundContext";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
-const caveat = Caveat({
-  variable: "--font-caveat",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-});
 
 const permanentMarker = Permanent_Marker({
   variable: "--font-permanent-marker",
@@ -43,12 +27,13 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Travel Personality Quiz",
   description: "Discover your travel personality type",
-  viewport: {
-    width: 'device-width',
-    initialScale: 1,
-    maximumScale: 1,
-    userScalable: false,
-  },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 1,
+  userScalable: false,
 };
 
 export default function RootLayout({
@@ -59,7 +44,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${caveat.variable} ${permanentMarker.variable} ${bitter.variable} ${inter.variable} antialiased`}
+        className={`${permanentMarker.variable} ${bitter.variable} ${inter.variable} antialiased`}
       >
         <SoundProvider>
           <BackgroundAudio />

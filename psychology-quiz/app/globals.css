@@ -6,15 +6,7 @@
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-  
-  /* Safe area insets for mobile */
-  --spacing-safe: env(safe-area-inset-bottom);
-  --spacing-safe-top: env(safe-area-inset-top);
-  --spacing-safe-bottom: env(safe-area-inset-bottom);
+  --font-sans: var(--font-inter);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -46,60 +38,6 @@ body {
 /* Utility class for safe area bottom padding */
 .pb-safe {
   padding-bottom: max(1rem, env(safe-area-inset-bottom));
-}
-
-/* Material Design 3 Expressive Animations */
-@keyframes shimmer {
-  0% {
-    background-position: -200% 0;
-  }
-  100% {
-    background-position: 200% 0;
-  }
-}
-
-@keyframes wave {
-  0%, 100% {
-    background-position: 0% 50%;
-  }
-  50% {
-    background-position: 100% 50%;
-  }
-}
-
-@keyframes wave-flow {
-  0%, 100% {
-    transform: translateX(0) scaleX(1);
-  }
-  50% {
-    transform: translateX(5%) scaleX(1.05);
-  }
-}
-
-@keyframes pulse-wave {
-  0%, 100% {
-    opacity: 0.6;
-    transform: translate(-50%, -50%) scale(1);
-  }
-  50% {
-    opacity: 1;
-    transform: translate(-50%, -50%) scale(1.3);
-  }
-}
-
-.animate-shimmer {
-  animation: shimmer 2s ease-in-out infinite;
-}
-
-.animate-wave {
-  animation: wave 3s ease-in-out infinite;
-}
-
-.animate-pulse-wave {
-  animation: pulse-wave 1.5s ease-in-out infinite;
-  position: absolute;
-  right: 0;
-  top: 50%;
 }
 
 /* Subtle bounce-up for swipe CTA (draws attention without being distracting) */

@@ -1,6 +1,6 @@
 # Travel Personality Quiz (app)
 
-This folder is the Next.js app. The repo root is a leftover scaffold. Run commands from here.
+This folder is the Next.js app. The repo root only forwards npm scripts. Run commands from here.
 
 ```bash
 npm install
