@@ -91,15 +91,18 @@ psychology-quiz/
 ## Handoff and design
 
 - **Product/design handoff:** See **`psychology-quiz/docs/HANDOFF.md`** for user flows, design decisions, and what to hand off to the company.
+- **Deploy and maintain:** See **`psychology-quiz/docs/OPERATIONS.md`** for hosting, env vars, content updates, and troubleshooting.
 - **Design tokens:** Fonts and personality theme colors are documented in the handoff doc and in `lib/types.ts` / `app/globals.css`.
 
 ## Deployment
 
-1. Set `DATABASE_URL` in the deployment environment (e.g. Vercel project env).
-2. Ensure the database is migrated and seeded (e.g. run `prisma migrate deploy` and `prisma db seed` in a build step or release pipeline).
-3. Build: from `psychology-quiz/`, run `npm run build` then `npm run start`, or connect the repo to Vercel and use the same build command.
+The real app lives in **`psychology-quiz/`**. On Vercel (or any host), set the root directory to that folder.
 
-For Vercel: set the **root directory** to `psychology-quiz` if the repo root is one level up.
+1. Provision PostgreSQL and set `DATABASE_URL` in the host environment.
+2. Migrate and seed the database (`npx prisma migrate deploy` and `npx prisma db seed` from `psychology-quiz/`).
+3. Build and start from `psychology-quiz/` (`npm run build` then `npm run start`), or connect the repo to Vercel.
+
+The current `build` script also migrates and seeds, so the database must be reachable at build time. Seeding **wipes and reloads** quiz content on every build. Full deploy steps, preview-database warnings, and content-update playbooks are in **`psychology-quiz/docs/OPERATIONS.md`**.
 
 ## License
 

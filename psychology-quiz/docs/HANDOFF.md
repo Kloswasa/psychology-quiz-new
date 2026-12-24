@@ -136,6 +136,7 @@ If the company wants non-technical editing, plan a CMS or admin UI (future work)
 | Item | Location / notes |
 |------|-------------------|
 | Repo + README | Root README and `psychology-quiz/` app; env via `.env.example` |
+| Deploy and maintain | See `docs/OPERATIONS.md` (hosting, seed policy, content updates) |
 | Database | PostgreSQL; schema and seed in `prisma/` |
 | Required assets | See `docs/ASSETS.md` (images, sounds, icons) |
 | Design tokens | This doc + `lib/types.ts` + `app/globals.css` |
@@ -146,22 +147,26 @@ If the company wants non-technical editing, plan a CMS or admin UI (future work)
 
 ## 8. Deployment and operations notes
 
+Full runbook: **[`OPERATIONS.md`](./OPERATIONS.md)** (Vercel setup, env vars, seed policy, content updates, troubleshooting).
+
 ### Environment variables
 
 - `DATABASE_URL` (required): PostgreSQL connection string.
 
 ### Build/seed behavior (important)
 
-The app’s build script currently runs database steps (`prisma migrate deploy` and `prisma db seed`) before `next build`.
+The app’s build script currently runs database steps (`prisma migrate deploy` and `prisma db seed`) before `next build`. Seed **deletes and recreates** all questions, answers, and traveler types.
 
 - If the company deploys to an environment where **build runs without DB access**, they should change the pipeline (recommended) to:
   - **Build:** `prisma generate && next build`
   - **Release step:** `prisma migrate deploy && prisma db seed` (or a one-time seed)
+- Preview deployments must not share the production database while seed-on-build is enabled.
 
 ### Production safety
 
 - Seeding on every deploy can be risky if it’s not idempotent for the company’s use case.
 - Decide whether seed runs only on first provision, or becomes a controlled “content publish” step.
+- Share-card images include a QR code. If the public domain changes, replace the six files in `public/images/share/`.
 
 ---
 
