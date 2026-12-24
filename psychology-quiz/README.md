@@ -1,6 +1,6 @@
 # Travel Personality Quiz (app)
 
-This folder is the Next.js app. The repo root is a leftover scaffold — run commands from here.
+This folder is the Next.js app. The repo root is a leftover scaffold. Run commands from here.
 
 ```bash
 npm install
@@ -10,6 +10,21 @@ npx prisma migrate deploy
 npx prisma db seed
 npm run dev
 ```
+
+Open [http://localhost:3000](http://localhost:3000).
+
+## Scripts
+
+| Script | Description |
+|--------|-------------|
+| `npm run dev` | Local Next.js server |
+| `npm run build` | `prisma generate`, migrate, seed, then `next build` |
+| `npm run start` | Production server after `build` |
+| `npm run lint` | ESLint |
+
+`DATABASE_URL` is required at runtime and, with the current build script, at build time. Seed wipes and reloads quiz tables.
+
+## Docs
 
 - Local setup and scripts: root [`README.md`](../README.md)
 - Deploy, content updates, and maintenance: [`docs/OPERATIONS.md`](./docs/OPERATIONS.md)

@@ -1,6 +1,19 @@
 # Travel Personality Quiz
 
-A RIASEC-based travel personality quiz (Next.js): intro → quiz → result with shareable outcomes and destination recommendations.
+A RIASEC-based travel personality quiz (Next.js): home → intro → quiz → result, with shareable outcomes and destination recommendations.
+
+The real app lives in **`psychology-quiz/`**. The repo root is a leftover Next.js scaffold. Run install, build, and deploy from `psychology-quiz/`.
+
+GitHub: [Kloswasa/psychology-quiz-new](https://github.com/Kloswasa/psychology-quiz-new)
+
+## Docs
+
+| Doc | Use it for |
+|-----|------------|
+| [`psychology-quiz/docs/OPERATIONS.md`](psychology-quiz/docs/OPERATIONS.md) | Deploy, env vars, seed policy, content updates, troubleshooting |
+| [`psychology-quiz/docs/HANDOFF.md`](psychology-quiz/docs/HANDOFF.md) | Product flow, design tokens, scoring, share behavior |
+| [`psychology-quiz/docs/ASSETS.md`](psychology-quiz/docs/ASSETS.md) | Required images, audio, and icons |
+| [`psychology-quiz/README.md`](psychology-quiz/README.md) | App-folder quick start |
 
 ## Tech stack
 
@@ -25,22 +38,16 @@ cd psychology-quiz
 npm install
 cp .env.example .env
 # Edit .env and set DATABASE_URL to your PostgreSQL connection string
+npx prisma migrate deploy
+npx prisma db seed
 npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000).
 
-### First-time database setup
+The quiz and result pages read from the database. Migrate and seed before the first `npm run dev`.
 
-The app uses Prisma. After setting `DATABASE_URL` in `.env`:
-
-```bash
-npx prisma migrate deploy
-npx prisma db seed
-```
-
-This creates tables and seeds questions, traveler types, and destination data.  
-**Note:** The `build` script runs `prisma generate`, `prisma migrate deploy`, and `prisma db seed` — ensure the database is reachable at build time if you deploy with seed-on-build.
+**Note:** The `build` script runs `prisma generate`, `prisma migrate deploy`, and `prisma db seed`. Seed **deletes and reloads** quiz content. The database must be reachable at build time if you deploy with seed-on-build. See [`OPERATIONS.md`](psychology-quiz/docs/OPERATIONS.md).
 
 ## Environment variables
 
@@ -50,7 +57,9 @@ This creates tables and seeds questions, traveler types, and destination data.
 
 See `.env.example` in the `psychology-quiz` folder. Do not commit `.env`; it is gitignored.
 
-## Scripts (from `psychology-quiz/`)
+## Scripts
+
+From the repo root, `npm run dev|build|start|lint` forwards to `psychology-quiz/`. Prefer running scripts inside `psychology-quiz/`:
 
 | Script | Description |
 |--------|-------------|
@@ -67,42 +76,39 @@ psychology-quiz/
 │   ├── page.tsx           # Home
 │   ├── intro/page.tsx     # Intro carousel
 │   ├── quiz/page.tsx      # Quiz flow
-│   ├── result/page.tsx    # Result + share
+│   ├── result/page.tsx    # Result + share (reads DB by ?type=)
 │   ├── api/
 │   │   ├── questions/     # GET quiz questions
 │   │   └── traveler-type/[type]/  # GET result by RIASEC type
 │   ├── layout.tsx
 │   └── globals.css
-├── components/            # UI components (Home, Intro, Quiz, Result, Share)
+├── components/            # UI (Home, Intro, Quiz, Result, Share, audio)
+├── docs/                  # HANDOFF, OPERATIONS, ASSETS
 ├── lib/
 │   ├── prisma.ts          # Prisma singleton
-│   └── types.ts           # RiasecType, theme colors
+│   ├── types.ts           # RiasecType, theme colors
+│   └── calculateResult.ts # Scoring and tie-break
 ├── prisma/
-│   ├── schema.prisma      # Questions, Answers, TravelerType
-│   └── seed.ts            # Seed data (questions, types, destinations)
+│   ├── schema.prisma
+│   ├── migrations/
+│   └── seed.ts            # Source of truth for quiz content
 └── public/                # Static assets (see docs/ASSETS.md)
 ```
 
 ## Assets and content
 
-- **Media:** Images and sounds are referenced under `public/` (e.g. `public/images/`, `public/sounds/`). The seed and UI expect a specific set of files. See **`psychology-quiz/docs/ASSETS.md`** for the full list.
-- **Copy & destinations:** Quiz questions, answers, traveler type copy, and destination links are in **`prisma/seed.ts`**. Edit the seed and re-run `npx prisma db seed` (or reset DB) to change content.
-
-## Handoff and design
-
-- **Product/design handoff:** See **`psychology-quiz/docs/HANDOFF.md`** for user flows, design decisions, and what to hand off to the company.
-- **Deploy and maintain:** See **`psychology-quiz/docs/OPERATIONS.md`** for hosting, env vars, content updates, and troubleshooting.
-- **Design tokens:** Fonts and personality theme colors are documented in the handoff doc and in `lib/types.ts` / `app/globals.css`.
+- **Media:** Images and sounds live under `public/`. See **`psychology-quiz/docs/ASSETS.md`**.
+- **Copy and destinations:** Questions, answers, traveler-type copy, and destination links are in **`prisma/seed.ts`**. Edit the seed and re-run `npx prisma db seed` to publish content. The next seed overwrites manual database edits.
 
 ## Deployment
 
-The real app lives in **`psychology-quiz/`**. On Vercel (or any host), set the root directory to that folder.
+On Vercel (or any host), set the root directory to **`psychology-quiz`**.
 
 1. Provision PostgreSQL and set `DATABASE_URL` in the host environment.
 2. Migrate and seed the database (`npx prisma migrate deploy` and `npx prisma db seed` from `psychology-quiz/`).
 3. Build and start from `psychology-quiz/` (`npm run build` then `npm run start`), or connect the repo to Vercel.
 
-The current `build` script also migrates and seeds, so the database must be reachable at build time. Seeding **wipes and reloads** quiz content on every build. Full deploy steps, preview-database warnings, and content-update playbooks are in **`psychology-quiz/docs/OPERATIONS.md`**.
+The current `build` script also migrates and seeds, so the database must be reachable at build time. Preview deployments that share the production database will re-seed production. Full deploy steps, preview-database warnings, and content-update playbooks are in **`psychology-quiz/docs/OPERATIONS.md`**.
 
 ## License
 

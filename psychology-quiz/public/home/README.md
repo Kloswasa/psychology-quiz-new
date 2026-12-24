@@ -1,13 +1,20 @@
 # Home page assets
 
-Assets for the Australia-themed home screen. Replace placeholder SVGs with exports from Figma if you have the design file.
+Australia-themed art for `HomePage.tsx`. Current files are PNG. Keep these names unless you also update the component.
 
-- **polaroid-beach.svg** – Beach scene polaroid (replace with photo export)
-- **polaroid-bushland.svg** – Bushland scene polaroid (replace with photo export)
-- **koala-stamp.svg** – Koala on stamp
-- **emblem-circle.svg** – Concentric circle / sun emblem
-- **kangaroo.svg** – Kangaroo silhouette
-- **boomerang.svg** – Boomerang graphic
-- **wildlife-sign.svg** – WILDLIFE AHEAD diamond sign
+| File | Role |
+|------|------|
+| `home-background.png` | Full-screen background |
+| `heading.png` | Heading art |
+| `sticker.png` | G'Day sticker |
+| `polaroid-beach.png` | Beach polaroid |
+| `polaroid-bushland.png` | Bushland polaroid |
+| `koala-stamp.png` | Koala stamp |
+| `emblem-circle.png` | Circle / sun emblem |
+| `kangaroo.png` | Kangaroo |
+| `boomerang.png` | Boomerang |
+| `wildlife-sign.png` | Wildlife sign |
 
-Export from Figma: select each asset → Export → SVG or PNG, save here.
+The home CTA is the **Press to start** button (swipe left also works). It does not load an icon from `public/icons/`.
+
+Full asset list: [`docs/ASSETS.md`](../../docs/ASSETS.md).

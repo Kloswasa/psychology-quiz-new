@@ -7,6 +7,7 @@ Related docs:
 - Product and design: [`HANDOFF.md`](./HANDOFF.md)
 - Asset file list: [`ASSETS.md`](./ASSETS.md)
 - Local setup overview: root [`README.md`](../../README.md)
+- App-folder quick start: [`../README.md`](../README.md)
 
 ---
 
@@ -17,7 +18,7 @@ A mobile-first Next.js quiz:
 1. Home (`/`)
 2. Intro carousel (`/intro`)
 3. Ten-question quiz (`/quiz`)
-4. Result page (`/result?type=REALISTIC` and the other five RIASEC types)
+4. Result page (`/result?type=REALISTIC` and the other five RIASEC types), with Save and Share
 
 Questions, answers, traveler-type copy, tips, trivia, and destination links live in **PostgreSQL**. Images and audio live in `public/`.
 
@@ -53,7 +54,7 @@ Always set the host’s **root directory** to `psychology-quiz`.
 The database must be reachable:
 
 - at **build time**, because the current `build` script migrates and seeds
-- at **runtime**, because `/api/questions`, `/api/traveler-type/[type]`, and `/result` all query Postgres
+- at **runtime**, because `/api/questions`, `/api/traveler-type/[type]`, and `/result` all query Postgres (`/result` reads Prisma directly)
 
 ---
 
@@ -251,7 +252,7 @@ Each type in `travelerTypes` has:
 - `destinations[]` with `name`, `reason`, optional `url`, optional `imageUrl`
 - `tips[]`, `trivia[]`
 
-The result page picks **3 random destinations** from that type’s list on each load.
+The result page picks **3 random destinations** from that type’s list on each load. The traveler **type** itself is deterministic for a given set of answers.
 
 Partner links in the current seed are KKday URLs. The owning team should:
 
@@ -293,8 +294,10 @@ Full checklist: [`ASSETS.md`](./ASSETS.md).
 Known gaps to be aware of:
 
 - `public/sounds/` currently has `question-1.mp3` through `question-5.mp3` only. Questions 6–10 request audio files that are not in the repo. Playback fails quietly.
-- `public/images/types/` is empty. Seed still points some types at `/images/types/...`, but the result screen prefers `/images/results/{TYPE}.png`.
-- `ASSETS.md` still mentions `question1-bg.png`; the seed uses `question1-bg.webp`.
+- `public/images/types/` is empty. Seed still points most types at `/images/types/...`, but the result screen loads `/images/results/{TYPE}.png`.
+- Share cards include a QR code. Update all six PNGs if the public domain changes.
+
+The current file inventory is in [`ASSETS.md`](./ASSETS.md).
 
 After asset changes, hard-refresh on a phone-sized viewport. The quiz preloads backgrounds, answer images, and result loading images before showing question 1.
 
@@ -393,8 +396,10 @@ Before calling a deploy done:
 - [ ] Database seeded with current `prisma/seed.ts`
 - [ ] Home, intro, all 10 questions, and a result page work on a phone
 - [ ] Destination links open
+- [ ] Save downloads the share image
 - [ ] Share works on iOS and Android (native share or copy-link fallback)
 - [ ] Share-card QR opens the live URL
+- [ ] Sound toggle works on home, intro, quiz, and result
 - [ ] HTTPS custom domain (if used) matches the QR and any printed materials
 - [ ] `.env` is not in git
 
@@ -416,7 +421,7 @@ Recommended follow-ups the current repo does not include:
 | Quiz questions and scoring types | Edit seed, re-seed | `prisma/seed.ts`, `lib/calculateResult.ts` |
 | Result copy, tips, trivia, destinations | Edit seed, re-seed | `prisma/seed.ts` |
 | Partner / affiliate URLs | Edit seed, re-seed, legal check | `prisma/seed.ts` |
-| Images, audio, share cards | Replace files, keep paths | `public/` |
+| Images, audio, share cards | Replace files, keep paths | `public/`, `docs/ASSETS.md` |
 | Theme colors and fonts | Code change | `lib/types.ts`, `app/layout.tsx`, `app/globals.css` |
 | Database schema | Prisma migration | `prisma/schema.prisma` |
 | Secrets | Host env only | `DATABASE_URL` |

@@ -1,7 +1,12 @@
 # Icons
 
-Place your **swipe-up** icon here:
+Files in this folder:
 
-- **`swipe-up.svg`** – used on the home page “Swipe up” button (shown twice, left and right of the text).
+| File | Status |
+|------|--------|
+| `swipe-up.svg` | Unused. Home CTA is now **Press to start**. |
+| `swipe-left.svg` | Unused |
+| `sound.svg` | Unused. The sound toggle uses inline SVG in `SoundToggleButton.tsx`. |
+| `mute.svg` | Unused. Same as above. |
 
-Use any size; the component displays it at 20×20 (size-5). PNG also works: use `swipe-up.png` and update `HomePage.tsx` to reference `/icons/swipe-up.png` if you prefer.
+If you restore an icon-based CTA or sound button, point the component at the file you want and update [`docs/ASSETS.md`](../../docs/ASSETS.md).
