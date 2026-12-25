@@ -89,13 +89,15 @@ const travelerTypes: Array<{
       'Slip, slop, slap — sunscreen, hat, and long sleeves are non‑negotiable in the Aussie sun.',
       'Book skydives, surf lessons, and kayak tours in advance; popular spots fill up in peak season.',
       'Check surf and weather conditions (BOM and local surf cams) before heading to beaches or trails.',
-      'Slow down a little—keep safety in mind and match the group’s pace.'
+      'Slow down a little—keep safety in mind and match the group’s pace.',
+      'Like a kangaroo, cover ground in steady hops and rest in the shade when the day heats up.'
     ],
     trivia: [
       "The Great Ocean Road is one of the world's most scenic coastal drives, stretching 243 km along Victoria.",
       "Australia has over 10,000 beaches — you could visit a new one every day for 27 years.",
       "Uluru is taller than the Eiffel Tower and sacred to the Anangu people.",
-      "Kangaroo is the symbol of strength and resilience of aboriginal art in Australia",
+      "In many Aboriginal art traditions, kangaroos stand for strength and resilience.",
+      "Red kangaroos can hop at up to 64 km/h, using their tail for balance.",
     ],
   },
   {
@@ -166,13 +168,15 @@ const travelerTypes: Array<{
       'Pre-book Aboriginal cultural experiences and museum entry (e.g. NMA, MONA, Australian Museum).',
       'Download apps or guides for national parks and heritage sites before you hit patchy coverage.',
       'Plan rest days — Australia’s distances are huge; factor in travel time between cities and regions.',
-      'Zoom out regularly—don’t get stuck in details that slow you down.'
+      'Zoom out regularly—don’t get stuck in details that slow you down.',
+      'Like a platypus, slow down, close out the noise, and hunt for the small details others miss.'
     ],
     trivia: [
       'The National Museum of Australia holds over 250,000 objects telling the story of the continent.',
       'Aboriginal culture is the oldest continuous culture on Earth — at least 65,000 years.',
       'MONA in Hobart is one of the world’s most provocative private museums, carved into a cliff.',
-      'Platypus is the symbol of individuality and being at peace alone in Australia aboriginal art',
+      'In some Aboriginal stories, the platypus stands for individuality and being at peace alone.',
+      'A platypus closes its eyes, ears, and nose underwater and hunts by sensing electric signals.',
     ],
   },
   {
@@ -230,13 +234,15 @@ const travelerTypes: Array<{
       'Hit Melbourne’s laneway galleries and Sydney’s Art Gallery of NSW on weekday mornings for fewer crowds.',
       'Bring a sketchbook or camera — street art in Melbourne and Sydney is world‑class and ever‑changing.',
       'Explore weekend markets: The Rocks (Sydney), Queen Vic (Melbourne), Salamanca (Hobart) for local crafts and vibes.',
-      'Set time checks—enjoy the scenery, but stay aware of the plan.'
+      'Set time checks—enjoy the scenery, but stay aware of the plan.',
+      'Like a brolga, leave room in the day for a spontaneous stop, a photo, or a little dance.'
     ],
     trivia: [
       'Melbourne’s laneways host one of the southern hemisphere’s biggest street art scenes.',
       'The Sydney Opera House roof is made of over 1 million tiles and is a UNESCO World Heritage Site.',
       'MONA’s owner also runs Dark Mofo — Tasmania’s winter arts and music festival that draws crowds from across the country.',
-      'Brolga the Native Crane linked to dance and ceremony, graceful in aboriginal art',
+      'In many Aboriginal cultures, the brolga is linked to dance, ceremony, and grace.',
+      'Brolgas perform a courtship dance of leaps, bows, and wing displays, often for life.',
     ],
   },
   {
@@ -289,13 +295,15 @@ const travelerTypes: Array<{
       'Join small-group food, walking, or day tours in Sydney, Melbourne, or regional towns to meet others.',
       'Stay in social hostels or boutique B&Bs where hosts share local tips and often organise get-togethers.',
       'Learn a few Aussie phrases and say g’day — locals love a chat and will often point you to hidden spots.',
-      'Look after yourself too—your needs matter as much as everyone else’s.'
+      'Look after yourself too—your needs matter as much as everyone else’s.',
+      'Like a southern right whale, stay close to your people and choose calm bays to rest and reconnect.'
     ],
     trivia: [
       'Australians are among the world’s most outgoing travellers — and just as welcoming at home.',
       'Food and wine tours in the Barossa, Hunter Valley, and Margaret River are top-rated for meeting people.',
       'Sydney’s Bondi to Coogee walk is as much a social experience as a scenic one — everyone says hi.',
-      'Southern Right Whale has seen as kin in Aboriginal culture, symbol of ancestry and care',
+      'For some coastal Nations, southern right whales are kin, linked to ancestry and care.',
+      'Southern right whale mothers stay with their calf for months in sheltered coastal bays.',
     ],
   },
   {
@@ -347,13 +355,15 @@ const travelerTypes: Array<{
       'Book luxury lodges (Qualia, Southern Ocean Lodge, Lizard Island) and VIP experiences well in advance.',
       'Use airport lounges and premium transfers to make long domestic flights feel seamless.',
       'Shoulder season (Apr–May, Sep–Oct) often has better rates and fewer crowds at top spots.',
-      'Share control—invite input to avoid tension and keep things smooth.'
+      'Share control—invite input to avoid tension and keep things smooth.',
+      'Like a dingo, travel with a small pack, share the plan, and hunt down the best local finds together.'
     ],
     trivia: [
       "Qualia on Hamilton Island is regularly named among the world's best luxury resorts.",
       "Australia has some of the most exclusive wilderness lodges, from the Kimberley to Tasmania.",
       "Wine regions like Barossa and Margaret River offer world-class cellar doors and fine dining.",
-      'Dingo resemble as Aboriginal kinship systems, as well as a symbol of adaptability',
+      'Many Aboriginal communities treat dingoes as kin and as a symbol of adaptability.',
+      'Dingoes often hunt in packs, which helps them take larger prey such as kangaroos.',
     ],
   },
   {
@@ -429,13 +439,15 @@ const travelerTypes: Array<{
       'Build buffer time — domestic flights and long drives (e.g. Sydney–Melbourne) eat into the day.',
       'Keep all bookings in one itinerary app; add confirmation numbers and contact details for tours and accommodation.',
       'Carry printed or digital copies of ID, bookings, and travel insurance; mobile coverage can drop in regional areas.',
-      'Leave buffer time—stick to the itinerary, but stay flexible when plans change.'
+      'Leave buffer time—stick to the itinerary, but stay flexible when plans change.',
+      'Like a wombat, keep a home base, mark your route, and return to rest before the next outing.'
     ],
     trivia: [
       "Sydney's Opal and Melbourne's myki make public transport straightforward and predictable in the cities.",
       "Australian long-distance trains (e.g. Indian Pacific, Ghan) run to a fixed schedule — plan around them.",
       "Driving on the left is the rule; speed limits are strictly enforced, especially in regional and outback areas.",
-      'Wombat got a respectation for its wisdom, resource use, land connection from Aboriginal culture',
+      'In many Aboriginal cultures, wombats are respected for wisdom, resourcefulness, and land ties.',
+      'Wombats spend much of their lives in burrows and mark feeding grounds with cube-shaped scats.',
 
     ],
   },
