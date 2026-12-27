@@ -2,7 +2,7 @@
 
 Static assets under `psychology-quiz/public/`. Paths below are relative to `public/` unless noted. Keep filenames in sync with `prisma/seed.ts` and the components that reference them.
 
-Folder notes: [`public/home/README.md`](../public/home/README.md), [`public/intro/README.md`](../public/intro/README.md), [`public/icons/README.md`](../public/icons/README.md).
+Folder notes: [`public/home/README.md`](../public/home/README.md), [`public/intro/README.md`](../public/intro/README.md), [`public/icons/README.md`](../public/icons/README.md), [`public/images/destinations/README.md`](../public/images/destinations/README.md).
 
 ---
 
@@ -152,16 +152,61 @@ Questions 1–5, 7, and 8 use text answers only.
 
 ### 5.7 Destination images
 
-Stored in seed as `imageUrl`. Naming: RIASEC prefix (`r`, `i`, `a`, `s`, `e`, `c`) plus number.
+Stored in seed as `imageUrl`. Files live in `public/images/destinations/` and are named after the destination, for example `destinations/bondi-beach-surf-lesson.webp`.
 
-| Type | Files in seed and on disk |
-|------|---------------------------|
-| Realistic | `destinations/r-1.webp`, `r-2.jpeg`, `r-3.webp` … `r-7.webp`, `r-8.jpeg`, `r-9.webp`, `r-10.jpeg` |
-| Investigative | `destinations/i-1.webp` … `i-6.webp`, `i-7.jpeg`, `i-8.webp`, `i-9.jpeg` |
-| Artistic | `destinations/a-1.jpg`, `a-2.webp`, `a-3.webp`, `a-4.jpeg` … `a-6.jpeg`, `a-7.webp` |
-| Social | `destinations/s-2.webp`, `s-3.png`, `s-4.jpeg` … `s-6.jpeg`, `s-7.webp` (no `s-1`) |
-| Enterprising | `destinations/e-1.webp` … `e-4.webp`, `e-5.jpeg`, `e-6.jpeg` |
-| Conventional | `destinations/c-1.webp` … `c-10.webp` |
+Do not number files by personality slot (`r-1.webp`, `i-2.webp`). Adding, removing, or reordering a destination should not require renaming other files. Team steps are in [`public/images/destinations/README.md`](../public/images/destinations/README.md).
+
+| File | Seed use |
+|------|----------|
+| `destinations/agnsw-mca-seasonal-exhibitions.webp` | Artistic |
+| `destinations/bellarine-fishing-beer-tasting.webp` | Realistic, Enterprising |
+| `destinations/bondi-beach-surf-lesson.webp` | Realistic |
+| `destinations/broken-bay-pearl-tour.jpeg` | Investigative |
+| `destinations/ceres-community-environment-park.jpeg` | Social |
+| `destinations/essential-melbourne-walking-tour.webp` | Conventional (commented) |
+| `destinations/fitzroy-market.jpg` | Artistic |
+| `destinations/great-ocean-road-2-day-tour.webp` | Conventional |
+| `destinations/great-ocean-road-grampians-3d2n.webp` | Conventional (commented) |
+| `destinations/great-ocean-road-penguin-parade-3-day.webp` | Conventional |
+| `destinations/great-ocean-road-skydiving.jpeg` | Realistic |
+| `destinations/hunter-valley-broken-bay-pearl-3d2n.webp` | Conventional (commented) |
+| `destinations/hunter-valley-day-tour-sydney.webp` | Conventional |
+| `destinations/hunter-valley-hot-air-balloon.webp` | Realistic |
+| `destinations/hunter-valley-wineries-day-trip.webp` | Investigative |
+| `destinations/irukandji-shark-ray-encounters.webp` | Social |
+| `destinations/legoland-discovery-centre-melbourne.webp` | Artistic |
+| `destinations/luna-park-melbourne.webp` | Social (commented) |
+| `destinations/manly-cove-kayak-tour.webp` | Realistic — kept for live DB until destinations are republished |
+| `destinations/marrickville-munch-food-tour.webp` | Enterprising |
+| `destinations/melbourne-4-day-fun-tour.webp` | Conventional |
+| `destinations/melbourne-connect.jpeg` | Enterprising |
+| `destinations/melbourne-foodies-bucket-list.webp` | Artistic |
+| `destinations/melbourne-goldfields-city-day-tour.webp` | Conventional |
+| `destinations/melbourne-moonlight-kayak.webp` | Realistic |
+| `destinations/melbourne-tandem-skydiving.webp` | Realistic |
+| `destinations/melbourne-tram-museum.jpeg` | Investigative |
+| `destinations/tribal-warrior-aboriginal-cultural-cruise.webp` | Investigative |
+| `destinations/ngv-winter-masterpieces-2025.jpeg` | Artistic (commented) |
+| `destinations/old-melbourne-ghost-tour.webp` | Realistic |
+| `destinations/paint-and-sip-sydney-tower-eye.jpeg` | Artistic (commented) |
+| `destinations/phillip-island-penguin-parade.png` | Social |
+| `destinations/phillip-island-thundercat-boat-tour.jpeg` | Realistic — kept for live DB until destinations are republished |
+| `destinations/pokolbin-shiraz-vertical-tasting.jpeg` | Enterprising |
+| `destinations/secrets-of-pearling-farm-cruise.webp` | Investigative |
+| `destinations/sovereign-hill.webp` | Investigative |
+| `destinations/stefano-marvello-cooking-class.jpeg` | Social (commented) |
+| `destinations/sydney-1-day-tour.webp` | Conventional (commented) |
+| `destinations/sydney-harbour-bridgeclimb.webp` | Realistic — file not on disk yet |
+| `destinations/sydney-opera-house-architectural-tour.webp` | Investigative |
+| `destinations/sydney-opera-house-backstage-tour.webp` | Investigative |
+| `destinations/sydney-opera-house-great-opera-hits.jpeg` | Artistic |
+| `destinations/sydney-walking-tour.jpeg` | Social (commented) |
+| `destinations/taronga-zoo-harbour-cruise.webp` | Conventional |
+| `destinations/torquay-surfing-lesson.webp` | Enterprising |
+| `destinations/wildlife-wonders-dawn-tour.webp` | Investigative (commented) |
+| `destinations/wilsons-promontory-wilderness-tour.webp` | Enterprising |
+| `destinations/wollongong-skydiving.jpeg` | Realistic |
+| `destinations/yarra-valley-wine-tour.webp` | Investigative |
 
 Exact paths are in `prisma/seed.ts`. Keep this list in sync when adding or removing destinations.
 

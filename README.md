@@ -12,7 +12,9 @@ GitHub: [Kloswasa/psychology-quiz-new](https://github.com/Kloswasa/psychology-qu
 |-----|------------|
 | [`psychology-quiz/docs/OPERATIONS.md`](psychology-quiz/docs/OPERATIONS.md) | Deploy, env vars, seed policy, content updates, troubleshooting |
 | [`psychology-quiz/docs/HANDOFF.md`](psychology-quiz/docs/HANDOFF.md) | Product flow, design tokens, scoring, share behavior |
+| [`psychology-quiz/docs/DESTINATIONS.md`](psychology-quiz/docs/DESTINATIONS.md) | How to recommend Sydney/Melbourne destinations consistently |
 | [`psychology-quiz/docs/ASSETS.md`](psychology-quiz/docs/ASSETS.md) | Required images, audio, and icons |
+| [`psychology-quiz/public/images/destinations/README.md`](psychology-quiz/public/images/destinations/README.md) | How to name and add destination card images |
 | [`psychology-quiz/README.md`](psychology-quiz/README.md) | App-folder quick start |
 
 ## Tech stack
@@ -83,7 +85,7 @@ psychology-quiz/
 │   ├── layout.tsx
 │   └── globals.css
 ├── components/            # UI (Home, Intro, Quiz, Result, Share, audio)
-├── docs/                  # HANDOFF, OPERATIONS, ASSETS
+├── docs/                  # HANDOFF, OPERATIONS, DESTINATIONS, ASSETS
 ├── lib/
 │   ├── prisma.ts          # Prisma singleton
 │   ├── types.ts           # RiasecType, theme colors

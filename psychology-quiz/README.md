@@ -29,4 +29,6 @@ Open [http://localhost:3000](http://localhost:3000).
 - Local setup and scripts: root [`README.md`](../README.md)
 - Deploy, content updates, and maintenance: [`docs/OPERATIONS.md`](./docs/OPERATIONS.md)
 - Product/design handoff: [`docs/HANDOFF.md`](./docs/HANDOFF.md)
+- Destination recommendation brief: [`docs/DESTINATIONS.md`](./docs/DESTINATIONS.md)
 - Assets: [`docs/ASSETS.md`](./docs/ASSETS.md)
+- Destination card images: [`public/images/destinations/README.md`](./public/images/destinations/README.md)

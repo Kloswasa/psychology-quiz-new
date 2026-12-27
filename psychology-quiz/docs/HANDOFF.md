@@ -3,7 +3,8 @@
 This document supports handoff from design/product to the company (engineering, product, or design team). Use it for onboarding, design consistency, and future iterations.
 
 Deploy and day-to-day maintenance: [`OPERATIONS.md`](./OPERATIONS.md).  
-Asset file list: [`ASSETS.md`](./ASSETS.md).
+Asset file list: [`ASSETS.md`](./ASSETS.md).  
+Destination recommendation brief for people or other AIs: [`DESTINATIONS.md`](./DESTINATIONS.md).
 
 ---
 
@@ -148,6 +149,8 @@ If the company wants non-technical editing, plan a CMS or admin UI (future work)
 
 - **In code/DB:** Quiz questions, answer options, traveler type titles/descriptions, destination names/links, tips, and trivia live in **`prisma/seed.ts`**. Changing copy or links means editing the seed and re-seeding.
 - **Partner links:** Seed data includes third-party URLs (for example KKday). The company owns link validation, affiliate tagging, and legal/compliance.
+- **Destination recommendations:** Use [`DESTINATIONS.md`](./DESTINATIONS.md) when asking a person or another AI for new Sydney or Melbourne picks. It locks personality matching, KKday vs official links, live-check rules, and the output format.
+- **Destination images:** Name card photos after the destination, for example `public/images/destinations/bondi-beach-surf-lesson.webp`, and set seed `imageUrl` to that path. Do not number files by personality slot. Team steps: [`public/images/destinations/README.md`](../public/images/destinations/README.md).
 - **Share QR:** The live URL is baked into the share PNGs. Domain changes require new share images.
 
 ---
@@ -160,6 +163,7 @@ If the company wants non-technical editing, plan a CMS or admin UI (future work)
 | Deploy and maintain | [`docs/OPERATIONS.md`](./OPERATIONS.md) |
 | Database | PostgreSQL; schema, migrations, and seed in `prisma/` |
 | Required assets | [`docs/ASSETS.md`](./ASSETS.md) |
+| Destination recommendation brief | [`docs/DESTINATIONS.md`](./DESTINATIONS.md) |
 | Design tokens | This doc + `lib/types.ts` + `app/globals.css` |
 | Folder asset notes | `public/home/README.md`, `public/intro/README.md`, `public/icons/README.md` |
 | Known limitations | Section 11 below |

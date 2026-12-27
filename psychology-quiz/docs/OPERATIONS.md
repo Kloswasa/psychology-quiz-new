@@ -6,6 +6,7 @@ Related docs:
 
 - Product and design: [`HANDOFF.md`](./HANDOFF.md)
 - Asset file list: [`ASSETS.md`](./ASSETS.md)
+- Destination recommendation brief: [`DESTINATIONS.md`](./DESTINATIONS.md)
 - Local setup overview: root [`README.md`](../../README.md)
 - App-folder quick start: [`../README.md`](../README.md)
 
@@ -260,6 +261,10 @@ Partner links in the current seed are KKday URLs. The owning team should:
 - add affiliate/tracking parameters if required
 - check that every URL still resolves
 
+For a consistent way to choose replacement destinations, including KKday vs official links and live-check rules, use [`DESTINATIONS.md`](./DESTINATIONS.md).
+
+Destination card images use slug filenames, not numbered slots. Save the photo as `public/images/destinations/<slug>.<ext>` and set `imageUrl` to `/images/destinations/<slug>.<ext>`. Adding or removing a destination does not require renaming other files. Team steps: [`public/images/destinations/README.md`](../public/images/destinations/README.md).
+
 ### 6.3 Scoring (do not change casually)
 
 Scoring lives in `lib/calculateResult.ts`:
@@ -282,7 +287,7 @@ Static files are served from `psychology-quiz/public/`. After replacing a file, 
 | Intro art | `public/intro/` | See `public/intro/README.md` |
 | Quiz backgrounds | `public/images/backgrounds/questionN-bg.webp` | Paths are in seed |
 | Answer images | `public/images/answers/` | Q6 and Q10 use `.gif` plus a matching `.webp` still |
-| Destination photos | `public/images/destinations/` | Filenames must match seed `imageUrl`s |
+| Destination photos | `public/images/destinations/` | Slug filenames must match seed `imageUrl`s. See `public/images/destinations/README.md` |
 | Result heroes | `public/images/results/{TYPE}.png` | Result UI loads these by type |
 | Result loading art | `public/images/results/result-{TYPE}.webp`, `quiz-loading.gif` | Preloaded during the quiz |
 | Share cards | `public/images/share/*.png` | Include QR; update if the domain changes |
@@ -419,8 +424,8 @@ Recommended follow-ups the current repo does not include:
 | Concern | Owner action | Location |
 |---------|----------------|----------|
 | Quiz questions and scoring types | Edit seed, re-seed | `prisma/seed.ts`, `lib/calculateResult.ts` |
-| Result copy, tips, trivia, destinations | Edit seed, re-seed | `prisma/seed.ts` |
-| Partner / affiliate URLs | Edit seed, re-seed, legal check | `prisma/seed.ts` |
+| Result copy, tips, trivia, destinations | Edit seed, re-seed | `prisma/seed.ts`, `docs/DESTINATIONS.md` |
+| Partner / affiliate URLs | Edit seed, re-seed, legal check | `prisma/seed.ts`, `docs/DESTINATIONS.md` |
 | Images, audio, share cards | Replace files, keep paths | `public/`, `docs/ASSETS.md` |
 | Theme colors and fonts | Code change | `lib/types.ts`, `app/layout.tsx`, `app/globals.css` |
 | Database schema | Prisma migration | `prisma/schema.prisma` |
