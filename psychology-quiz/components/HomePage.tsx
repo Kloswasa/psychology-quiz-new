@@ -205,7 +205,7 @@ export function HomePage() {
         }`}
       >
         <Image
-          src="/home/home-background.png"
+          src="/home/home_background.webp"
           alt=""
           fill
           className="object-cover object-center"
@@ -232,7 +232,7 @@ export function HomePage() {
         >
           <div className="block w-full touch-manipulation rounded drop-shadow-md">
             <Image
-              src="/home/sticker.png"
+              src="/home/sticker.webp"
               alt="Good day mate"
               width={200}
               height={240}
@@ -253,7 +253,7 @@ export function HomePage() {
         >
           <div className="block w-full touch-manipulation rounded drop-shadow-md">
             <Image
-              src="/home/polaroid-beach.png"
+              src="/home/polaroid-beach.webp"
               alt="Typical australian beach"
               width={540}
               height={610}
@@ -275,7 +275,7 @@ export function HomePage() {
         >
           <div className="block w-full touch-manipulation rounded drop-shadow-md">
             <Image
-              src="/home/emblem-circle.png"
+              src="/home/sun.webp"
               alt="Concentric circle emblem"
               width={160}
               height={160}
@@ -296,7 +296,7 @@ export function HomePage() {
         >
           <div className="block w-full touch-manipulation rounded drop-shadow-md">
             <Image
-              src="/home/koala-stamp.png"
+              src="/home/stamp.webp"
               alt="Koala stamp"
               width={180}
               height={217}
@@ -318,7 +318,7 @@ export function HomePage() {
         >
           <div className="block w-full text-center">
             <img
-              src="/home/heading.png"
+              src="/home/heading.webp"
               alt="Australia Calls"
               className="w-full h-auto object-contain drop-shadow-md"
               style={{ maxWidth: '100%' }}
@@ -382,7 +382,7 @@ export function HomePage() {
         >
           <div className="block w-full touch-manipulation rounded drop-shadow-md">
             <Image
-              src="/home/polaroid-bushland.png"
+              src="/home/polaroid-bushland.webp"
               alt="Bushland"
               width={400}
               height={471}
@@ -404,7 +404,7 @@ export function HomePage() {
         >
           <div className="block w-full touch-manipulation rounded drop-shadow-md">
             <Image
-              src="/home/wildlife-sign.png"
+              src="/home/sign.webp"
               alt="Wildlife ahead"
               width={190}
               height={211}
@@ -425,7 +425,7 @@ export function HomePage() {
         >
           <div className="block w-full touch-manipulation rounded drop-shadow-md">
             <Image
-              src="/home/kangaroo.png"
+              src="/home/kangaroo.webp"
               alt="Kangaroo"
               width={260}
               height={312}
