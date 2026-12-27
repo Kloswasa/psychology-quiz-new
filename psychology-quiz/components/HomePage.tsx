@@ -446,7 +446,7 @@ export function HomePage() {
         >
           <div className="block w-full touch-manipulation rounded drop-shadow-md">
             <Image
-              src="/home/boomerang.png"
+              src="/home/boomerang.webp"
               alt="Boomerang"
               width={600}
               height={300}
