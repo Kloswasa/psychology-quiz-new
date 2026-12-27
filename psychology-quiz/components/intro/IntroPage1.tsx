@@ -69,7 +69,7 @@ export function IntroPage1({ isActive = false }: IntroPage1Props) {
         </h2>
         <p className="text-sm text-black  text-center">
           Welcome to the travel personality quiz, designed by our team{' '}
-          <img src="intro/visionverse-logo.png" alt="Visionverse team" className="w-24 h-14 mx-auto my-2 rounded-xl" />
+          <img src="intro/visionverse_logo.webp" alt="Visionverse team" className="w-24 h-14 mx-auto my-2 rounded-xl" />
          to make your next travel to Australia become easier than ever!
         </p>
       </motion.div>
@@ -110,7 +110,7 @@ export function IntroPage1({ isActive = false }: IntroPage1Props) {
             className="inline-block"
           >
             <img
-              src="/intro/Hex.png"
+              src="/intro/hex.webp"
               alt="RIASEC"
               className="w-16 h-16   object-contain"
             />

@@ -53,8 +53,8 @@ export function IntroPage2({ isActive = false }: IntroPage2Props) {
         <div className="flex justify-center gap-8">
           {/* Left: vertical options + one selected (orange) */}
           <div className="flex items-center gap-2">
-            <img src="/intro/instruct1.png" alt="Arrow up" className="w-25 h-27" />
-            <img src="/intro/instruct2.png" alt="Arrow up" className="w-24 h-28" />
+            <img src="/intro/instruct1.webp" alt="Arrow up" className="w-25 h-27" />
+            <img src="/intro/instruct2.webp" alt="Arrow up" className="w-24 h-28" />
           </div>
           
         </div>
@@ -75,7 +75,7 @@ export function IntroPage2({ isActive = false }: IntroPage2Props) {
           result it be."
         </p>
         <motion.img
-          src="/intro/buself.png"
+          src="/intro/buself.webp"
           alt="Be yourself"
           className="absolute -top-8 left-1/2"
           style={{ transform: 'translateX(-50%) rotate(-6deg)' }}

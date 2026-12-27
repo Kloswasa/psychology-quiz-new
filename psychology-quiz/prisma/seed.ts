@@ -21,7 +21,7 @@ const travelerTypes: Array<{
     description:
       'You thrive in the outdoors and seek hands-on experiences that challenge and energize you.',
     imageUrl: '/images/types/REALISTIC.png',
-    shareImageUrl: '/images/share/adventure-seeker.png',
+    shareImageUrl: '/images/share/adventure_seeker.webp',
     destinations: [
       {
         name: "Old Melbourne Ghost Tour",
@@ -105,7 +105,7 @@ const travelerTypes: Array<{
     description:
       'Curious and analytical, you love destinations rich with history, science, and discovery.',
     imageUrl: '/images/types/INVESTIGATIVE.png',
-    shareImageUrl: '/images/share/cultural-explorer.png',
+    shareImageUrl: '/images/share/cultural_explorer.webp',
     destinations: [
     
       {
@@ -190,7 +190,7 @@ const travelerTypes: Array<{
     description:
       'You seek expressive, unique, and inspirational places—art, design, and creative scenes.',
     imageUrl: '/images/types/ARTISTIC.png',
-    shareImageUrl: '/images/share/creative-wanderer.png',
+    shareImageUrl: '/images/share/creative_wanderer.webp',
     destinations: [
       {
         name: "Fitzroy Market",
@@ -256,7 +256,7 @@ const travelerTypes: Array<{
     description:
       'You enjoy meeting people, group activities, and immersive local experiences.',
     imageUrl: '/images/types/SOCIAL.png',
-    shareImageUrl: '/images/share/connection-traveler.png',
+    shareImageUrl: '/images/share/connection_traveler.webp',
     destinations: [
       
       {
@@ -316,8 +316,8 @@ const travelerTypes: Array<{
     title: 'The Opportunistic Adventurer',
     description:
       'You love premium experiences, unique stays, and curated itineraries with flair.',
-    imageUrl: '/images/results/ENTERPRISING.png',
-    shareImageUrl: '/images/share/opportunistic-adventurer.png',
+    imageUrl: '/images/results/enterprising.webp',
+    shareImageUrl: '/images/share/opportunistic_adventurer.webp',
     destinations: [
       {
         name: "2-Hour Surfing Lesson at Torquay | Melbourne",
@@ -389,7 +389,7 @@ const travelerTypes: Array<{
     description:
       'You appreciate organized trips, efficient schedules, and reliable comforts.',
     imageUrl: '/images/types/CONVENTIONAL.png',
-    shareImageUrl: '/images/share/planned-traveler.png',
+    shareImageUrl: '/images/share/planned_traveler.webp',
     destinations: [
       {
         name: "Great Ocean Road, Penguin Parade & Free City 3-Day Tour from Melbourne | Victoria",
@@ -558,27 +558,27 @@ const questions: Array<{
       {
         text: 'Friendship',
         riasecType: 'SOCIAL',
-        imageUrl: '/images/answers/q9-1.png',
+        imageUrl: '/images/answers/q9_1.webp',
       },
       {
         text: 'Inspiration',
         riasecType: 'ARTISTIC',
-        imageUrl: '/images/answers/q9-2.png',
+        imageUrl: '/images/answers/q9_2.webp',
       },
       {
         text: 'Completion',
         riasecType: 'CONVENTIONAL',
-        imageUrl: '/images/answers/q9-3.png',
+        imageUrl: '/images/answers/q9_3.webp',
       },
       {
         text: 'Discovery',
         riasecType: 'INVESTIGATIVE',
-        imageUrl: '/images/answers/q9-4.png',
+        imageUrl: '/images/answers/q9_4.webp',
       },
       {
         text: 'Victory',
         riasecType: 'ENTERPRISING',
-        imageUrl: '/images/answers/q9-5.png',
+        imageUrl: '/images/answers/q9_5.webp',
       },
     ],
   },

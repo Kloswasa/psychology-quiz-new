@@ -44,11 +44,11 @@ Used by `HomePage.tsx`. Current files are PNG.
 
 | File | Used in | Notes |
 |------|---------|--------|
-| `visionverse-logo.png` | Intro page 1 | Logo on the RIASEC screen. Path in code is `intro/visionverse-logo.png` (relative). |
-| `Hex.png` | Intro page 1 | Rotating RIASEC hex |
-| `instruct1.png` | Intro page 2 | How-to illustration |
-| `instruct2.png` | Intro page 2 | How-to illustration |
-| `buself.png` | Intro page 2 | How-to illustration |
+| `visionverse_logo.webp` | Intro page 1 | Logo on the RIASEC screen. Path in code is `intro/visionverse_logo.webp` (relative). |
+| `hex.webp` | Intro page 1 | Rotating RIASEC hex |
+| `instruct1.webp` | Intro page 2 | How-to illustration |
+| `instruct2.webp` | Intro page 2 | How-to illustration |
+| `buself.webp` | Intro page 2 | How-to illustration |
 | `band.webp` | Intro page 3 | Sample experience image |
 | `sample-surf.jpg` | — | Present in the folder; current intro page 3 uses `band.webp` |
 
@@ -68,16 +68,16 @@ Used by `HomePage.tsx`. Current files are PNG.
 
 ### 5.1 Result heroes (what the UI loads)
 
-`TravelerResult.tsx` loads `/images/results/{TYPE}.png`:
+`TravelerResult.tsx` loads `/images/results/{type}.webp`:
 
 | Path |
 |------|
-| `results/REALISTIC.png` |
-| `results/INVESTIGATIVE.png` |
-| `results/ARTISTIC.png` |
-| `results/SOCIAL.png` |
-| `results/ENTERPRISING.png` |
-| `results/CONVENTIONAL.png` |
+| `results/realistic.webp` |
+| `results/investigative.webp` |
+| `results/artistic.webp` |
+| `results/social.webp` |
+| `results/enterprising.webp` |
+| `results/conventional.webp` |
 
 ### 5.2 Result loading art
 
@@ -95,7 +95,7 @@ Preloaded on the quiz page and shown while the result is calculated:
 
 ### 5.3 Seed `imageUrl` for traveler types
 
-`prisma/seed.ts` stores these paths on `TravelerType.imageUrl`. The result screen prefers `results/{TYPE}.png`, so missing `types/` files do not break the current result hero.
+`prisma/seed.ts` stores these paths on `TravelerType.imageUrl`. The result screen prefers `results/{type}.webp`, so missing `types/` files do not break the current result hero.
 
 | RIASEC | Seed `imageUrl` | File on disk |
 |--------|-----------------|--------------|
@@ -103,23 +103,23 @@ Preloaded on the quiz page and shown while the result is calculated:
 | Investigative | `/images/types/INVESTIGATIVE.png` | `types/` is empty |
 | Artistic | `/images/types/ARTISTIC.png` | `types/` is empty |
 | Social | `/images/types/SOCIAL.png` | `types/` is empty |
-| Enterprising | `/images/results/ENTERPRISING.png` | Present |
+| Enterprising | `/images/results/enterprising.webp` | Present |
 | Conventional | `/images/types/CONVENTIONAL.png` | `types/` is empty |
 
-If you add files under `types/`, keep seed paths aligned. The result UI still keys off `results/{TYPE}.png`.
+If you add files under `types/`, keep seed paths aligned. The result UI still keys off `results/{type}.webp`.
 
 ### 5.4 Share images (one per type)
 
-These PNGs include a QR code. Replace all six if the public URL changes.
+These WebP files include a QR code. Replace all six if the public URL changes.
 
 | Path | Seed / type |
 |------|-------------|
-| `share/adventure-seeker.png` | Realistic — The Adventure Seeker |
-| `share/cultural-explorer.png` | Investigative — The Cultural Explorer |
-| `share/creative-wanderer.png` | Artistic — The Creative Wanderer |
-| `share/connection-traveler.png` | Social — The Connection Traveler |
-| `share/opportunistic-adventurer.png` | Enterprising — The Opportunistic Adventurer |
-| `share/planned-traveler.png` | Conventional — The Planned Traveler |
+| `share/adventure_seeker.webp` | Realistic — The Adventure Seeker |
+| `share/cultural_explorer.webp` | Investigative — The Cultural Explorer |
+| `share/creative_wanderer.webp` | Artistic — The Creative Wanderer |
+| `share/connection_traveler.webp` | Social — The Connection Traveler |
+| `share/opportunistic_adventurer.webp` | Enterprising — The Opportunistic Adventurer |
+| `share/planned_traveler.webp` | Conventional — The Planned Traveler |
 
 ### 5.5 Quiz backgrounds
 
@@ -145,7 +145,7 @@ GIF answers need a matching `.webp` still with the same basename. The UI shows t
 | Question | Files |
 |----------|--------|
 | Q6 | `answers/q6-1.gif` … `q6-4.gif` and `q6-1.webp` … `q6-4.webp` |
-| Q9 | `answers/q9-1.png` … `q9-5.png` |
+| Q9 | `answers/q9_1.webp` … `q9_5.webp` |
 | Q10 | `answers/q10-1.gif` … `q10-4.gif` and `q10-1.webp` … `q10-4.webp` |
 
 Questions 1–5, 7, and 8 use text answers only.
@@ -218,9 +218,9 @@ Exact paths are in `prisma/seed.ts`. Keep this list in sync when adding or remov
 - [ ] Questions 6–10 have no spoken clips; the quiz does not request audio for them
 - [ ] Home PNGs listed in section 2
 - [ ] Intro files listed in section 3 that the UI references
-- [ ] Result heroes: `public/images/results/{TYPE}.png` for all six types
+- [ ] Result heroes: `public/images/results/{type}.webp` for all six types
 - [ ] Result loading art: `quiz-loading.gif` and `result-{TYPE}.webp`
-- [ ] Share images: all six `public/images/share/*.png`, QR pointing at the live URL
+- [ ] Share images: all six `public/images/share/*.webp`, QR pointing at the live URL
 - [ ] Quiz backgrounds: `question1-bg.webp` … `question10-bg.webp`
 - [ ] Answer images for Q6, Q9, Q10, including `.webp` stills for GIF questions
 - [ ] Destination images referenced in seed

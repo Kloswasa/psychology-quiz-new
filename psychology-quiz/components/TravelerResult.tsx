@@ -132,12 +132,12 @@ export default function TravelerResult({
   const bgColor = themeColor ?? '#4A90D9';
   const bgColorHover = useMemo(() => darkenHex(bgColor, 0.2), [bgColor]);
   const resultImageSrc =
-    (riasecType ? `/images/results/${riasecType}.png` : null) ?? imageUrl ?? null;
+    (riasecType ? `/images/results/${riasecType.toLowerCase()}.webp` : null) ?? imageUrl ?? null;
 
   const imageToShare = shareImageUrl ?? resultImageSrc ?? imageUrl ?? null;
   const shareImageFilename =
     (shareImageUrl && shareImageUrl.split('/').pop()) ||
-    (riasecType ? `travel-result-${riasecType}.png` : 'travel-result.png');
+    (riasecType ? `travel-result-${riasecType}.webp` : 'travel-result.webp');
 
   const [saving, setSaving] = useState(false);
 
@@ -183,7 +183,7 @@ export default function TravelerResult({
       const blob = await res.blob();
       const filename =
         (shareImageUrl && shareImageUrl.split('/').pop()) ||
-        (riasecType ? `travel-result-${riasecType}.png` : 'travel-result.png');
+        (riasecType ? `travel-result-${riasecType}.webp` : 'travel-result.webp');
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
       a.download = filename;

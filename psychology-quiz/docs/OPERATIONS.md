@@ -288,9 +288,9 @@ Static files are served from `psychology-quiz/public/`. After replacing a file, 
 | Quiz backgrounds | `public/images/backgrounds/questionN-bg.webp` | Paths are in seed |
 | Answer images | `public/images/answers/` | Q6 and Q10 use `.gif` plus a matching `.webp` still |
 | Destination photos | `public/images/destinations/` | Slug filenames must match seed `imageUrl`s. See `public/images/destinations/README.md` |
-| Result heroes | `public/images/results/{TYPE}.png` | Result UI loads these by type |
+| Result heroes | `public/images/results/{type}.webp` | Result UI loads these by type |
 | Result loading art | `public/images/results/result-{TYPE}.webp`, `quiz-loading.gif` | Preloaded during the quiz |
-| Share cards | `public/images/share/*.png` | Include QR; update if the domain changes |
+| Share cards | `public/images/share/*.webp` | Include QR; update if the domain changes |
 | Background music | `public/sounds/main-bg.mp3` | Starts after first tap on Home |
 | Per-question audio | `public/sounds/question-N.mp3` | Quiz plays `question-1` … `question-5` |
 
@@ -299,7 +299,7 @@ Full checklist: [`ASSETS.md`](./ASSETS.md).
 Known gaps to be aware of:
 
 - `public/sounds/` has `question-1.mp3` through `question-5.mp3`. Questions 6–10 have no spoken clips.
-- `public/images/types/` is empty. Seed still points most types at `/images/types/...`, but the result screen loads `/images/results/{TYPE}.png`.
+- `public/images/types/` is empty. Seed still points most types at `/images/types/...`, but the result screen loads `/images/results/{type}.webp`.
 - Share cards include a QR code. Update all six PNGs if the public domain changes.
 
 The current file inventory is in [`ASSETS.md`](./ASSETS.md).

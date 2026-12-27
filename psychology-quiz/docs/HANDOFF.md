@@ -60,7 +60,7 @@ Result URLs look like `/result?type=REALISTIC`. Shared links depend on that quer
 
 ## 3. Design decisions (for consistency)
 
-- **RIASEC model:** Six types — Realistic, Investigative, Artistic, Social, Enterprising, Conventional. Each type has a dedicated color (see `lib/types.ts` for `PERSONALITY_THEME_COLORS`). Result heroes load from `public/images/results/{TYPE}.png`.
+- **RIASEC model:** Six types — Realistic, Investigative, Artistic, Social, Enterprising, Conventional. Each type has a dedicated color (see `lib/types.ts` for `PERSONALITY_THEME_COLORS`). Result heroes load from `public/images/results/{type}.webp`.
 - **Traveler type names in product copy:**
 
   | RIASEC | Title in seed |
@@ -74,7 +74,7 @@ Result URLs look like `/result?type=REALISTIC`. Shared links depend on that quer
 
 - **Mobile-first:** Viewport is locked (`maximumScale: 1`, `userScalable: false`). Safe-area insets are used (`pb-safe`, `env(safe-area-inset-bottom)`).
 - **Background audio:** `public/sounds/main-bg.mp3` starts after the first interaction on Home and continues across routes. Per-question clips are `/sounds/question-1.mp3` … `/sounds/question-5.mp3`. Questions 6–10 have no spoken clips. The sound toggle is already in the UI (`SoundToggleButton.tsx`).
-- **Share cards:** One PNG per type in `public/images/share/`. These images include a QR code. If the public domain changes, replace all six files.
+- **Share cards:** One WebP per type in `public/images/share/`. These images include a QR code. If the public domain changes, replace all six files.
 
 ### Share behavior (as implemented)
 
@@ -241,7 +241,7 @@ Performance and stability:
 
 - No CMS, auth, analytics, or automated tests.
 - Seed-on-build wipes quiz tables on every production build.
-- `public/images/types/` is empty. Seed still points most type `imageUrl`s at `/images/types/...`. The result UI loads `/images/results/{TYPE}.png` instead.
+- `public/images/types/` is empty. Seed still points most type `imageUrl`s at `/images/types/...`. The result UI loads `/images/results/{type}.webp` instead.
 - Per-question audio plays only for questions 1–5. Questions 6–10 have no spoken clips.
 - Open Graph image URLs are relative.
 - Destination recommendations, tips, and trivia are randomized (3 of the type’s list) on each result load.
