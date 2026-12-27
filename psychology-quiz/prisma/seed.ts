@@ -72,13 +72,7 @@ const travelerTypes: Array<{
         imageUrl: '/images/destinations/wollongong-skydiving.jpeg',
       },
       {
-        name: "Sydney Harbour BridgeClimb",
-        reason: "Guided climb to the 134 m summit, with day, twilight, and night sessions.",
-        url: "kkday.com/product/579427",
-        imageUrl: '/images/destinations/sydney-harbour-bridgeclimb.webp',
-      },
-      {
-        name: "Sydney Harbour BridgeClimb",
+        name: "Sydney Harbour Bridge Climb",
         reason: "Guided climb to the 134 m summit, with day, twilight, and night sessions.",
         url: "kkday.com/product/579427",
         imageUrl: '/images/destinations/sydney-harbour-bridgeclimb.webp',

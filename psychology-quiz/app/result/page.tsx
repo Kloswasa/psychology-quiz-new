@@ -48,8 +48,8 @@ export default async function ResultPage({ searchParams }: Props) {
 
   const allDestinations = JSON.parse(data.destinations) as Array<{ name: string; reason: string; url?: string }>;
   const destinations = pickRandom(allDestinations, 3);
-  const tips = JSON.parse(data.tips) as string[];
-  const trivia = JSON.parse(data.trivia) as string[];
+  const tips = pickRandom(JSON.parse(data.tips) as string[], 3);
+  const trivia = pickRandom(JSON.parse(data.trivia) as string[], 3);
 
   const shareUrl = `/result?type=${data.riasecType}`;
   const shareTitle = `I'm ${data.title}! What's your travel personality?`;

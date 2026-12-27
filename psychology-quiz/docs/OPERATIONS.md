@@ -253,7 +253,7 @@ Each type in `travelerTypes` has:
 - `destinations[]` with `name`, `reason`, optional `url`, optional `imageUrl`
 - `tips[]`, `trivia[]`
 
-The result page picks **3 random destinations** from that type’s list on each load. The traveler **type** itself is deterministic for a given set of answers.
+The result page picks **3 random destinations**, **3 random tips**, and **3 random trivia** from that type’s lists on each load. The traveler **type** itself is deterministic for a given set of answers.
 
 Partner links in the current seed are KKday URLs. The owning team should:
 

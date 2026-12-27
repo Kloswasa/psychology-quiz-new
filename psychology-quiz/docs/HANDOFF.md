@@ -53,7 +53,7 @@ Result URLs look like `/result?type=REALISTIC`. Shared links depend on that quer
 - **Tie-break:** If scores tie, the earlier type in this order wins: Realistic, Investigative, Artistic, Social, Enterprising, Conventional.
 - **Data integrity:** Questions render in `order` sequence. Answers belong to their question.
 - **Result type:** The same answers always produce the same type.
-- **Destinations:** The result page shows **3 random destinations** from that type’s seed list on each load. Tips and trivia carousels use the full seeded lists.
+- **Destinations:** The result page shows **3 random destinations** from that type’s seed list on each load. Tips and trivia carousels also show **3 random items** from that type’s seeded lists.
 - **Layout:** UI is capped around 430px wide and is meant to be used on a phone.
 
 ---
@@ -244,7 +244,7 @@ Performance and stability:
 - `public/images/types/` is empty. Seed still points most type `imageUrl`s at `/images/types/...`. The result UI loads `/images/results/{TYPE}.png` instead.
 - Per-question audio plays only for questions 1–5. Questions 6–10 have no spoken clips.
 - Open Graph image URLs are relative.
-- Destination recommendations are randomized (3 of the type’s list) on each result load.
+- Destination recommendations, tips, and trivia are randomized (3 of the type’s list) on each result load.
 - Unused files still in the repo: `public/icons/swipe-up.svg`, `swipe-left.svg`, `sound.svg`, `mute.svg`, `public/intro/sample-surf.jpg`. Current UI does not reference them.
 
 ---

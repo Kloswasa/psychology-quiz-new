@@ -3,6 +3,7 @@
 import { useState, useCallback, useEffect, useMemo } from 'react';
 import ShareButton from '@/components/ShareButton';
 import { SoundToggleButton } from '@/components/SoundToggleButton';
+import { SwipeCarousel } from '@/components/SwipeCarousel';
 
 type Destination = { name: string; reason: string; url?: string; imageUrl?: string };
 
@@ -18,63 +19,44 @@ const SECTION_RADIUS = 'rounded-2xl';
 
 function RecommendationCarousel({ destinations, themeColor }: { destinations: Destination[]; themeColor?: string }) {
   const dotColor = themeColor ?? '#4A90D9';
-  const [index, setIndex] = useState(0);
-  const [touchStart, setTouchStart] = useState<number | null>(null);
-  const len = destinations.length;
-  const d = destinations[index];
-
-  const goTo = useCallback(
-    (i: number) => setIndex((len + i) % len),
-    [len]
-  );
-
-  useEffect(() => {
-    if (len <= 1) return;
-    const id = setInterval(() => goTo(index + 1), 5000);
-    return () => clearInterval(id);
-  }, [len, index, goTo]);
-
-  const onTouchStart = (e: React.TouchEvent) =>
-    setTouchStart(e.targetTouches[0].clientX);
-  const onTouchEnd = (e: React.TouchEvent) => {
-    if (touchStart == null || len <= 1) return;
-    const dx = e.changedTouches[0].clientX - touchStart;
-    if (Math.abs(dx) > 40) goTo(dx > 0 ? index - 1 : index + 1);
-    setTouchStart(null);
-  };
 
   return (
-    <div className="mt-3">
-      <div
-        className="overflow-hidden rounded-xl bg-white/80 shadow-sm"
-        onTouchStart={onTouchStart}
-        onTouchEnd={onTouchEnd}
-      >
-        <div className="flex min-h-[120px]">
-          {/* Left: image – placeholder per Figma card (destination image when available) */}
-          <div className="w-[42%] shrink-0 overflow-hidden rounded-l-xl bg-[#E8E4DC]">
-  {d.imageUrl ? (
-    // eslint-disable-next-line @next/next/no-img-element
-    <img
-      src={d.imageUrl}
-      alt={d.name}
-      className="h-full min-h-[120px] w-full object-cover"
-    />
-  ) : (
-    <div className="h-full min-h-[120px] w-full" aria-hidden />
-  )}
-</div>
-          {/* Right: title, description, Detail button */}
-          <div className="flex flex-1 flex-col justify-between p-3">
-            <div>
-              <h3 className="line-clamp-2 font-bold text-neutral-900">{d.name}</h3>
-              <p className="mt-1 line-clamp-2 text-sm text-neutral-700">
-                {d.reason}
-              </p>
+    <SwipeCarousel
+      length={destinations.length}
+      themeColor={dotColor}
+      getAriaLabel={(i) => `Go to recommendation ${i + 1}`}
+      contentClassName="overflow-hidden rounded-xl bg-white/80 shadow-sm"
+    >
+      {(index) => {
+        const d = destinations[index];
+        if (!d) return null;
+
+        return (
+          <div className="flex min-h-[120px]">
+            {/* Left: image – placeholder per Figma card (destination image when available) */}
+            <div className="w-[42%] shrink-0 overflow-hidden rounded-l-xl bg-[#E8E4DC]">
+              {d.imageUrl ? (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
+                  src={d.imageUrl}
+                  alt={d.name}
+                  className="h-full min-h-[120px] w-full object-cover"
+                />
+              ) : (
+                <div className="h-full min-h-[120px] w-full" aria-hidden />
+              )}
             </div>
-            <button
-              type="button"
-              className="mt-2 w-fit 
+            {/* Right: title, description, Detail button */}
+            <div className="flex flex-1 flex-col justify-between p-3">
+              <div>
+                <h3 className="line-clamp-2 min-h-[2lh] font-bold text-neutral-900">{d.name}</h3>
+                <p className="mt-1 line-clamp-2 text-sm text-neutral-700">
+                  {d.reason}
+                </p>
+              </div>
+              <button
+                type="button"
+                className="mt-2 w-fit 
               flex-1 rounded-xl 
               border-2 border-neutral-300 
               bg-white px-4 py-1.5 
@@ -82,36 +64,19 @@ function RecommendationCarousel({ destinations, themeColor }: { destinations: De
               transition 
               shadow-sm 
               hover:bg-neutral-100"
-              onClick={() => d.url && window.open(d.url, '_blank', 'noopener,noreferrer')}
-                // className="mt-2 w-fit   text-sm font-medium text-neutral-800 hover:bg-neutral-50"
-              style={{
-                borderColor: dotColor,
-                color: dotColor,
-              }}
-            >
-              Detail
-            </button>
+                onClick={() => d.url && window.open(d.url, '_blank', 'noopener,noreferrer')}
+                style={{
+                  borderColor: dotColor,
+                  color: dotColor,
+                }}
+              >
+                Detail
+              </button>
+            </div>
           </div>
-        </div>
-      </div>
-      {/* Carousel dots */}
-      {len > 1 && (
-        <div className="mt-3 flex justify-center gap-1.5">
-          {destinations.map((_, i) => (
-            <button
-              key={i}
-              type="button"
-              onClick={() => setIndex(i)}
-              className="h-2 w-2 rounded-full transition-colors focus:outline-none focus:ring-2 focus:ring-offset-1"
-              style={{
-                backgroundColor: i === index ? dotColor : '#D1D5DB',
-              }}
-              aria-label={`Go to recommendation ${i + 1}`}
-            />
-          ))}
-        </div>
-      )}
-    </div>
+        );
+      }}
+    </SwipeCarousel>
   );
 }
 
@@ -125,59 +90,18 @@ function TextCarousel({
   themeColor?: string;
 }) {
   const dotColor = themeColor ?? '#4A90D9';
-  const [index, setIndex] = useState(0);
-  const [touchStart, setTouchStart] = useState<number | null>(null);
-  const len = items.length;
-  const text = items[index];
-
-  const goTo = useCallback(
-    (i: number) => setIndex((len + i) % len),
-    [len]
-  );
-
-  useEffect(() => {
-    if (len <= 1) return;
-    const id = setInterval(() => goTo(index + 1), 5000);
-    return () => clearInterval(id);
-  }, [len, index, goTo]);
-
-  const onTouchStart = (e: React.TouchEvent) =>
-    setTouchStart(e.targetTouches[0].clientX);
-  const onTouchEnd = (e: React.TouchEvent) => {
-    if (touchStart == null || len <= 1) return;
-    const dx = e.changedTouches[0].clientX - touchStart;
-    if (Math.abs(dx) > 40) goTo(dx > 0 ? index - 1 : index + 1);
-    setTouchStart(null);
-  };
-
-  if (len === 0) return null;
 
   return (
-    <div className="mt-3">
-      <div
-        className="flex h-[5rem] items-center justify-center overflow-hidden rounded-xl bg-white/80 px-4 py-12 shadow-sm"
-        onTouchStart={onTouchStart}
-        onTouchEnd={onTouchEnd}
-      >
-        <p className="line-clamp-3 text-left text-sm text-neutral-800">{text}</p>
-      </div>
-      {len > 1 && (
-        <div className="mt-3 flex justify-center gap-1.5">
-          {items.map((_, i) => (
-            <button
-              key={i}
-              type="button"
-              onClick={() => setIndex(i)}
-              className="h-2 w-2 rounded-full transition-colors focus:outline-none focus:ring-2 focus:ring-offset-1"
-              style={{
-                backgroundColor: i === index ? dotColor : '#D1D5DB',
-              }}
-              aria-label={`${ariaLabelPrefix} ${i + 1}`}
-            />
-          ))}
-        </div>
+    <SwipeCarousel
+      length={items.length}
+      themeColor={dotColor}
+      getAriaLabel={(i) => `${ariaLabelPrefix} ${i + 1}`}
+      contentClassName="flex h-[5rem] items-center justify-center overflow-hidden rounded-xl bg-white/80 px-4 py-12 shadow-sm"
+    >
+      {(index) => (
+        <p className="line-clamp-3 text-left text-sm text-neutral-800">{items[index]}</p>
       )}
-    </div>
+    </SwipeCarousel>
   );
 }
 
