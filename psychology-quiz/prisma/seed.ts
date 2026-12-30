@@ -74,7 +74,7 @@ const travelerTypes: Array<{
       {
         name: "Sydney Harbour Bridge Climb",
         reason: "Guided climb to the 134 m summit, with day, twilight, and night sessions.",
-        url: "kkday.com/product/579427",
+        url: "https://kkday.com/product/579427",
         imageUrl: '/images/destinations/sydney-harbour-bridgeclimb.webp',
       },
       {
