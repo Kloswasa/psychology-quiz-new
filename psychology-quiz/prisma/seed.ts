@@ -79,7 +79,7 @@ const travelerTypes: Array<{
       },
       {
         name: "Grand Canyon Walking Track",
-        reason: "Walking track through the Grand Canyon, with views of the canyon and the Colorado River.",
+        reason: "A 6.3 km Blue Mountains loop near Blackheath, with waterfalls, creeks, and canyon views.",
         url: "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/grand-canyon-track",
         imageUrl: '/images/destinations/grand-canyon-walking-track.webp',
       },
