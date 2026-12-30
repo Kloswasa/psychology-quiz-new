@@ -80,16 +80,16 @@ Personalities:
 
 ## 3. Personality matching rules
 
-Use the seed titles and descriptions. Pick the strongest fit, not a generic city highlight.
+Use the seed titles and descriptions. Pick the strongest fit, not a generic city highlight. Result and share art print the same opening sentence, then add an animal line.
 
 | RIASEC | Title | Description in seed | Must fit | Strong examples | Weak examples |
 |--------|-------|---------------------|----------|-----------------|---------------|
-| REALISTIC | The Action Adventurer | Outdoors, hands-on, challenging | Physical activity or adrenaline | BridgeClimb, kayak, surf lesson, skydive | Museum ticket, hop-on hop-off bus |
-| INVESTIGATIVE | The Curious Investigator | History, science, discovery | Learning, culture, First Nations, heritage | Opera House tour, Sovereign Hill, museum, cultural cruise | Dinner cruise, shopping market |
-| ARTISTIC | The Inspiration Seeker | Art, design, creative scenes | Art, performance, design, street art | NGV, AGNSW, laneway art tour, opera concert | Zoo ticket, airport shuttle |
-| SOCIAL | The Warm Companion | Meeting people, group activities | Shared group experience | Food tour, wildlife day tour, cooking class | Solo museum visit |
-| ENTERPRISING | The Opportunistic Adventurer | Premium, unique, curated | Higher-end or curated experience | Dinner cruise, wine tasting with lunch | Free gallery entry, public tram |
-| CONVENTIONAL | The Planned Traveler | Organized, efficient, reliable | Timed itinerary or bundled ticket | Hop-on hop-off, zoo + ferry, 3-day package | Unscheduled neighbourhood wander |
+| REALISTIC | The Action Adventurer | Hands-on and outdoorsy, you learn by doing and love a challenge. | Physical activity or adrenaline | BridgeClimb, kayak, surf lesson, skydive | Museum ticket, hop-on hop-off bus |
+| INVESTIGATIVE | The Curious Investigator | Curious and observant, you love uncovering hidden details. | Learning, culture, First Nations, heritage | Opera House tour, Sovereign Hill, museum, cultural cruise | Dinner cruise, shopping market |
+| ARTISTIC | The Inspiration Seeker | Expressive and creative, you travel for beauty and meaning. | Art, performance, design, street art | NGV, AGNSW, laneway art tour, opera concert | Zoo ticket, airport shuttle |
+| SOCIAL | The Warm Companion | Empathetic and caring, you travel to connect and belong. | Shared group experience | Food tour, wildlife day tour, cooking class | Solo museum visit |
+| ENTERPRISING | The Opportunistic Adventurer | Bold and persuasive, you travel with drive and purpose. | Higher-end or curated experience | Dinner cruise, wine tasting with lunch | Free gallery entry, public tram |
+| CONVENTIONAL | The Planned Traveler | Organised and routine-oriented, you travel best with a clear plan. | Timed itinerary or bundled ticket | Hop-on hop-off, zoo + ferry, 3-day package | Unscheduled neighbourhood wander |
 
 ---
 
@@ -100,7 +100,7 @@ Do not mix these in one recommendation set.
 ### `kkday`
 
 - Return a live `https://www.kkday.com/.../product/...` URL.
-- Affiliate short links such as `https://kkday.sjv.io/...` may be added later for seed data. They are optional in the recommendation.
+- Current seed data already uses many `https://kkday.sjv.io/...` affiliate links. Those are optional in the recommendation; a live KKday product URL is enough.
 - Confirm the product page loads and still describes the same experience.
 - KKday often blocks simple curl with Cloudflare. Open the product page in a browser or fetch tool.
 

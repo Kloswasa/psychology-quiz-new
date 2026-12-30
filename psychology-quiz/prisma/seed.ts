@@ -19,7 +19,7 @@ const travelerTypes: Array<{
     riasecType: 'REALISTIC',
     title: 'The Action Adventurer',
     description:
-      'You thrive in the outdoors and seek hands-on experiences that challenge and energize you.',
+      'Hands-on and outdoorsy, you learn by doing and love a challenge.',
     imageUrl: '/images/results/realistic.webp',
     shareImageUrl: '/images/share/the_action_adventurer.webp',
     destinations: [
@@ -103,7 +103,7 @@ const travelerTypes: Array<{
     riasecType: 'INVESTIGATIVE',
     title: 'The Curious Investigator',
     description:
-      'Curious and analytical, you love destinations rich with history, science, and discovery.',
+      'Curious and observant, you love uncovering hidden details.',
     imageUrl: '/images/results/investigative.webp',
     shareImageUrl: '/images/share/the_curious_investigator.webp',
     destinations: [
@@ -188,7 +188,7 @@ const travelerTypes: Array<{
     riasecType: 'ARTISTIC',
     title: 'The Inspiration Seeker',
     description:
-      'You seek expressive, unique, and inspirational places—art, design, and creative scenes.',
+      'Expressive and creative, you travel for beauty and meaning.',
     imageUrl: '/images/results/artistic.webp',
     shareImageUrl: '/images/share/the_inspiration_seeker.webp',
     destinations: [
@@ -254,7 +254,7 @@ const travelerTypes: Array<{
     riasecType: 'SOCIAL',
     title: 'The Warm Companion',
     description:
-      'You enjoy meeting people, group activities, and immersive local experiences.',
+      'Empathetic and caring, you travel to connect and belong.',
     imageUrl: '/images/results/social.webp',
     shareImageUrl: '/images/share/the_warm_companion.webp',
     destinations: [
@@ -315,7 +315,7 @@ const travelerTypes: Array<{
     riasecType: 'ENTERPRISING',
     title: 'The Opportunistic Adventurer',
     description:
-      'You love premium experiences, unique stays, and curated itineraries with flair.',
+      'Bold and persuasive, you travel with drive and purpose.',
     imageUrl: '/images/results/enterprising.webp',
     shareImageUrl: '/images/share/opportunistic_adventurer.webp',
     destinations: [
@@ -387,7 +387,7 @@ const travelerTypes: Array<{
     riasecType: 'CONVENTIONAL',
     title: 'The Planned Traveler',
     description:
-      'You appreciate organized trips, efficient schedules, and reliable comforts.',
+      'Organised and routine-oriented, you travel best with a clear plan.',
     imageUrl: '/images/results/conventional.webp',
     shareImageUrl: '/images/share/planned_traveler.webp',
     destinations: [

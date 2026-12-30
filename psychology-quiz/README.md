@@ -32,3 +32,4 @@ Open [http://localhost:3000](http://localhost:3000).
 - Destination recommendation brief: [`docs/DESTINATIONS.md`](./docs/DESTINATIONS.md)
 - Assets: [`docs/ASSETS.md`](./docs/ASSETS.md)
 - Destination card images: [`public/images/destinations/README.md`](./public/images/destinations/README.md)
+- Home, intro, and icon folder notes: [`public/home/README.md`](./public/home/README.md), [`public/intro/README.md`](./public/intro/README.md), [`public/icons/README.md`](./public/icons/README.md)

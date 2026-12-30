@@ -43,7 +43,7 @@ Home (/) → Intro (/intro) → Quiz (/quiz) → Result (/result?type=REALISTIC)
 - **Home:** Australia-themed collage. CTA is **Press to start**. A left swipe in the bottom zone also continues. Background audio can start after the first tap. Sound toggle is in the top-right.
 - **Intro:** Three screens (RIASEC explainer, how to play, what you will get). Swipe or pagination to move; **Start** on the last screen.
 - **Quiz:** One question per screen. Answers map to RIASEC dimensions. Progress bar, back button, and sound toggle. Questions 6, 9, and 10 use image answers. All questions use full-bleed backgrounds. After the last answer, a short loading screen plays, then the result route opens.
-- **Result:** Type-specific hero image (animal name, title, and personality copy are printed on the art), three destination cards, tips, and trivia. **Save** downloads the share image. **Share** uses the native share sheet when available. Seed `title` is used in share text and Open Graph. Seed `description` is used in Open Graph.
+- **Result:** Type-specific hero image (animal name, title, and personality copy are printed on the art), three destination cards, tips, and trivia. **Save** downloads the share image. **Share** uses the native share sheet when available. Seed `title` is used in share text and Open Graph. Seed `description` is used in Open Graph and matches the opening sentence printed on the result and share art.
 
 Result URLs look like `/result?type=REALISTIC`. Shared links depend on that query param.
 
@@ -148,7 +148,7 @@ If the company wants non-technical editing, plan a CMS or admin UI (future work)
 ## 6. Content and copy ownership
 
 - **In code/DB:** Quiz questions, answer options, traveler type titles/descriptions, destination names/links, tips, and trivia live in **`prisma/seed.ts`**. Changing copy or links means editing the seed and re-seeding.
-- **Partner links:** Seed data includes third-party URLs (for example KKday). The company owns link validation, affiliate tagging, and legal/compliance.
+- **Partner links:** Seed data currently mixes KKday product URLs, `kkday.sjv.io` affiliate links, and official venue or operator sites. The company owns link validation, affiliate tagging, and legal/compliance.
 - **Destination recommendations:** Use [`DESTINATIONS.md`](./DESTINATIONS.md) when asking a person or another AI for new Sydney or Melbourne picks. It locks personality matching, KKday vs official links, live-check rules, and the output format.
 - **Destination images:** Name card photos after the destination, for example `public/images/destinations/bondi-beach-surf-lesson.webp`, and set seed `imageUrl` to that path. Do not number files by personality slot. Team steps: [`public/images/destinations/README.md`](../public/images/destinations/README.md).
 - **Share URL:** The live URL is printed on the share images. Domain changes require new share images.
@@ -165,7 +165,7 @@ If the company wants non-technical editing, plan a CMS or admin UI (future work)
 | Required assets | [`docs/ASSETS.md`](./ASSETS.md) |
 | Destination recommendation brief | [`docs/DESTINATIONS.md`](./DESTINATIONS.md) |
 | Design tokens | This doc + `lib/types.ts` + `app/globals.css` |
-| Folder asset notes | `public/home/README.md`, `public/intro/README.md` |
+| Folder asset notes | `public/home/README.md`, `public/intro/README.md`, `public/icons/README.md`, `public/images/destinations/README.md` |
 | Known limitations | Section 11 below |
 
 ---

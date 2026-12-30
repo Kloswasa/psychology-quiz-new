@@ -250,14 +250,14 @@ The quiz UI currently assumes **10 questions** in a few places (progress default
 
 Each type in `travelerTypes` has:
 
-- `title`, `description`
-- `imageUrl`, `shareImageUrl`
+- `title`, `description` — Open Graph uses seed `description`; result and share art print the same opening sentence, then add an animal line
+- `imageUrl`, `shareImageUrl` — `imageUrl` currently points at `/images/results/{type}.webp`
 - `destinations[]` with `name`, `reason`, optional `url`, optional `imageUrl`
 - `tips[]`, `trivia[]`
 
 The result page picks **3 random destinations**, **3 random tips**, and **3 random trivia** from that type’s lists on each load. The traveler **type** itself is deterministic for a given set of answers.
 
-Partner links in the current seed are KKday URLs. The owning team should:
+The current seed mixes KKday product URLs, `kkday.sjv.io` affiliate links, and official venue or operator sites. The owning team should:
 
 - replace or keep those links
 - add affiliate/tracking parameters if required
@@ -291,7 +291,7 @@ Static files are served from `psychology-quiz/public/`. After replacing a file, 
 | Answer images | `public/images/answers/` | Q6 and Q10 use `.gif` plus a matching `.webp` still |
 | Destination photos | `public/images/destinations/` | Slug filenames must match seed `imageUrl`s. See `public/images/destinations/README.md` |
 | Result heroes | `public/images/results/{type}.webp` | Result UI loads these by type |
-| Result loading art | `public/images/results/result-{TYPE}.webp`, `quiz-loading.gif` | Preloaded during the quiz |
+| Result loading art | `public/images/results/result-{TYPE}.webp`, `quiz-loading.gif` | Preloaded during the quiz. Separate from the full result heroes |
 | Share cards | `public/images/share/*.webp` | Print the site URL; update if the domain changes |
 | Background music | `public/sounds/main-bg.mp3` | Starts after first tap on Home |
 | Per-question audio | `public/sounds/question-N.mp3` | Quiz plays `question-1` … `question-5` |
@@ -345,7 +345,7 @@ Existing migrations:
 
 Most UI lives in `psychology-quiz/components/` and `psychology-quiz/app/`. Theme colors are in `lib/types.ts`. Fonts are loaded in `app/layout.tsx`. Global CSS is `app/globals.css`.
 
-Retest on a narrow mobile width (the layout is capped around 430px).
+Retest on a narrow mobile width. Home, intro, and quiz are capped at 430px wide. The result page uses `max-w-lg`.
 
 ### Rotate database credentials
 

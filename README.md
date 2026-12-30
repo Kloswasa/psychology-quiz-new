@@ -6,6 +6,8 @@ The real app lives in **`psychology-quiz/`**. The repo root only forwards npm sc
 
 GitHub: [Kloswasa/psychology-quiz-new](https://github.com/Kloswasa/psychology-quiz-new)
 
+Live site: [https://australia-call.vision-verse.com.au](https://australia-call.vision-verse.com.au)
+
 ## Docs
 
 | Doc | Use it for |
@@ -15,6 +17,9 @@ GitHub: [Kloswasa/psychology-quiz-new](https://github.com/Kloswasa/psychology-qu
 | [`psychology-quiz/docs/DESTINATIONS.md`](psychology-quiz/docs/DESTINATIONS.md) | How to recommend Sydney/Melbourne destinations consistently |
 | [`psychology-quiz/docs/ASSETS.md`](psychology-quiz/docs/ASSETS.md) | Required images and audio |
 | [`psychology-quiz/public/images/destinations/README.md`](psychology-quiz/public/images/destinations/README.md) | How to name and add destination card images |
+| [`psychology-quiz/public/home/README.md`](psychology-quiz/public/home/README.md) | Home page art |
+| [`psychology-quiz/public/intro/README.md`](psychology-quiz/public/intro/README.md) | Intro carousel art |
+| [`psychology-quiz/public/icons/README.md`](psychology-quiz/public/icons/README.md) | Icon folder notes |
 | [`psychology-quiz/README.md`](psychology-quiz/README.md) | App-folder quick start |
 
 ## Tech stack

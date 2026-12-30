@@ -2,7 +2,7 @@
 
 Static assets under `psychology-quiz/public/`. Paths below are relative to `public/` unless noted. Keep filenames in sync with `prisma/seed.ts` and the components that reference them.
 
-Folder notes: [`public/home/README.md`](../public/home/README.md), [`public/intro/README.md`](../public/intro/README.md), [`public/images/destinations/README.md`](../public/images/destinations/README.md).
+Folder notes: [`public/home/README.md`](../public/home/README.md), [`public/intro/README.md`](../public/intro/README.md), [`public/icons/README.md`](../public/icons/README.md), [`public/images/destinations/README.md`](../public/images/destinations/README.md).
 
 ---
 
@@ -71,7 +71,7 @@ Used by `HomePage.tsx`. Current files are WebP.
 
 ### 5.2 Result loading art
 
-Preloaded on the quiz page and shown while the result is calculated:
+Preloaded on the quiz page and shown while the result is calculated. These are loading silhouettes, separate from the full result heroes in section 5.1:
 
 | Path |
 |------|
