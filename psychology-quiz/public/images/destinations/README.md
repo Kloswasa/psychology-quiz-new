@@ -62,9 +62,8 @@ Exact paths live in `prisma/seed.ts`. Files are grouped by personality type.
 | `bellarine-fishing-beer-tasting.webp` | Shared with Enterprising |
 | `hunter-valley-hot-air-balloon.webp` | |
 | `wollongong-skydiving.jpeg` | |
-| `sydney-harbour-bridgeclimb.webp` | Referenced in seed; file not on disk yet |
-| `manly-cove-kayak-tour.webp` | Removed from current seed; still used by live DB until republish |
-| `phillip-island-thundercat-boat-tour.jpeg` | Removed from current seed; still used by live DB until republish |
+| `sydney-harbour-bridgeclimb.webp` | |
+| `grand-canyon-walking-track.webp` | Seed uses this file. `grand-canyon-walking-track.jpg` is an unused duplicate. |
 
 ### Investigative — The Curious Investigator
 
@@ -88,21 +87,21 @@ Exact paths live in `prisma/seed.ts`. Files are grouped by personality type.
 | `fitzroy-market.jpg` | |
 | `melbourne-foodies-bucket-list.webp` | |
 | `legoland-discovery-centre-melbourne.webp` | |
-| `ngv-winter-masterpieces-2025.jpeg` | Commented in seed |
-| `paint-and-sip-sydney-tower-eye.jpeg` | Commented in seed |
 | `sydney-opera-house-great-opera-hits.jpeg` | |
 | `agnsw-mca-seasonal-exhibitions.webp` | |
+| `art-laneway-arcade-and-culture-tour.webp` | |
+| `ngv-triennial-2026.jpg` | |
 
 ### Social — The Warm Companion
 
 | File | Notes |
 |------|--------|
-| `luna-park-melbourne.webp` | Commented in seed |
 | `phillip-island-penguin-parade.png` | |
-| `stefano-marvello-cooking-class.jpeg` | Commented in seed |
-| `sydney-walking-tour.jpeg` | Commented in seed |
 | `ceres-community-environment-park.jpeg` | |
 | `irukandji-shark-ray-encounters.webp` | |
+| `melbourne-guided-chocolate-walking-tour.webp` | |
+| `yarra-river-2-hour-guided-canoe-nature-tour.webp` | |
+| `sydney-harbour-theatrical-pirates-cruise.webp` | |
 
 ### Enterprising — The Opportunistic Adventurer
 
@@ -114,20 +113,36 @@ Exact paths live in `prisma/seed.ts`. Files are grouped by personality type.
 | `marrickville-munch-food-tour.webp` | |
 | `pokolbin-shiraz-vertical-tasting.jpeg` | |
 | `melbourne-connect.jpeg` | |
+| `starward-distillery-tour-whisky-tasting.webp` | |
+| `aqua-sculpt-floating-pilates-at-park-hyatt-melbourne.webp` | |
 
 ### Conventional — The Planned Traveler
 
 | File | Notes |
 |------|--------|
 | `great-ocean-road-penguin-parade-3-day.webp` | |
-| `great-ocean-road-grampians-3d2n.webp` | Commented in seed |
 | `great-ocean-road-2-day-tour.webp` | |
 | `melbourne-4-day-fun-tour.webp` | |
 | `melbourne-goldfields-city-day-tour.webp` | |
-| `essential-melbourne-walking-tour.webp` | Commented in seed |
-| `hunter-valley-broken-bay-pearl-3d2n.webp` | Commented in seed |
 | `hunter-valley-day-tour-sydney.webp` | |
 | `taronga-zoo-harbour-cruise.webp` | |
-| `sydney-1-day-tour.webp` | Commented in seed |
+| `sydney-attractions-combo-pass.webp` | |
+| `melbourne-zoo-general-admission-ticket.webp` | |
+| `australian-national-maritime-museum-ticket.webp` | |
 
-Add `sydney-harbour-bridgeclimb.webp` before publishing those Realistic cards.
+### Unused files still in this folder
+
+These files are on disk and are not referenced by the current seed:
+
+- `essential-melbourne-walking-tour.webp`
+- `grand-canyon-walking-track.jpg`
+- `great-ocean-road-grampians-3d2n.webp`
+- `hunter-valley-broken-bay-pearl-3d2n.webp`
+- `luna-park-melbourne.webp`
+- `manly-cove-kayak-tour.webp`
+- `ngv-winter-masterpieces-2025.jpeg`
+- `paint-and-sip-sydney-tower-eye.jpeg`
+- `phillip-island-thundercat-boat-tour.jpeg`
+- `stefano-marvello-cooking-class.jpeg`
+- `sydney-1-day-tour.webp`
+- `sydney-walking-tour.jpeg`

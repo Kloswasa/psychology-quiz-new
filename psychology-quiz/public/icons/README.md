@@ -1,12 +1,5 @@
 # Icons
 
-Files in this folder:
+The current UI does not load icon files from this folder. The sound toggle is inline SVG in `SoundToggleButton.tsx`. Home uses the **Press to start** text CTA.
 
-| File | Status |
-|------|--------|
-| `swipe-up.svg` | Unused. Home CTA is now **Press to start**. |
-| `swipe-left.svg` | Unused |
-| `sound.svg` | Unused. The sound toggle uses inline SVG in `SoundToggleButton.tsx`. |
-| `mute.svg` | Unused. Same as above. |
-
-If you restore an icon-based CTA or sound button, point the component at the file you want and update [`docs/ASSETS.md`](../../docs/ASSETS.md).
+Full asset list: [`docs/ASSETS.md`](../../docs/ASSETS.md).

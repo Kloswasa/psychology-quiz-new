@@ -37,6 +37,8 @@ The Git repo root is **not** the app.
 
 GitHub: `https://github.com/Kloswasa/psychology-quiz-new`
 
+Live site: `https://australia-call.vision-verse.com.au`
+
 Always set the host’s **root directory** to `psychology-quiz`.
 
 ---
@@ -187,13 +189,13 @@ Until that split is in place, use a **separate database for Preview** so preview
 
 ### 5.4 Custom domain and share cards
 
-Share images in `public/images/share/` print the site URL at the bottom (currently `psychology-quiz-new.vercel.app`). If the public URL or domain changes:
+Share images in `public/images/share/` print the site URL at the bottom (currently `australia-call.vision-verse.com.au`). If the public URL or domain changes:
 
 1. Update the printed URL on all six share images.
 2. Replace the files in `public/images/share/`.
 3. Redeploy.
 
-Result pages already set Open Graph and Twitter metadata from the traveler type. For reliable social previews, set the production site URL as the metadata base in `app/layout.tsx` (or equivalent) so image URLs are absolute.
+Result pages already set Open Graph and Twitter metadata from the traveler type. On the live host, previews currently resolve to absolute `https://australia-call.vision-verse.com.au/images/share/...` URLs. Set the production site URL as the metadata base in `app/layout.tsx` if you want that locked independently of the request host.
 
 ### 5.5 Other hosts
 
@@ -380,7 +382,7 @@ They do **not** need a committed `.env`. They copy `.env.example` locally.
 | Home loads, quiz stuck on “Loading questions…” | `/api/questions` failed | Check runtime `DATABASE_URL`, migrations, and that seed has been run |
 | Result page says “Result not found” | Type missing in DB, or bad `?type=` | Re-seed; confirm URL uses `REALISTIC` etc. |
 | Broken images | Path in seed/code does not match `public/` | Compare seed paths with files on disk |
-| Share preview has no image | Relative OG image URL, or crawler cannot reach the site | Use an absolute production URL; confirm share images exist |
+| Share preview has no image | Crawler cannot reach the site, or share image path is wrong | Confirm the live share image URL; set `metadataBase` if previews need a fixed host |
 | Printed URL on share card is wrong | Domain changed after share images were made | Replace the six share images |
 | Audio missing on later questions | Questions 6–10 have no spoken clips | Expected. Add files and include those question numbers in `QUESTIONS_WITH_AUDIO` if they should speak |
 | Preview deploy changed live quiz copy | Preview used the production DB and seed-on-build | Separate preview DB; stop seeding on every build |
@@ -414,7 +416,7 @@ Recommended follow-ups the current repo does not include:
 - CI that runs `lint` and a build
 - Splitting migrate/seed out of `npm run build`
 - CMS or admin UI if non-developers need to edit copy
-- Absolute Open Graph URLs
+- `metadataBase` for Open Graph, if previews should not depend on the request host
 - Missing question audio for Q6–Q10
 
 ---
