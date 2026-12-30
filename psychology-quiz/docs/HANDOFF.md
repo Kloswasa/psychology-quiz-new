@@ -242,7 +242,6 @@ Performance and stability:
 
 - No CMS, auth, analytics, or automated tests.
 - Seed-on-build wipes quiz tables on every production build.
-- `public/images/types/` is empty. Seed still points most type `imageUrl`s at `/images/types/...`. The result UI loads `/images/results/{type}.webp` instead.
 - Per-question audio plays only for questions 1–5. Questions 6–10 have no spoken clips.
 - Open Graph image paths in code are relative. The live host currently resolves them to absolute URLs.
 - Destination recommendations, tips, and trivia are randomized (3 of the type’s list) on each result load.

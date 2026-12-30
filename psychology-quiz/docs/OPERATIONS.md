@@ -301,7 +301,6 @@ Full checklist: [`ASSETS.md`](./ASSETS.md).
 Known gaps to be aware of:
 
 - `public/sounds/` has `question-1.mp3` through `question-5.mp3`. Questions 6–10 have no spoken clips.
-- `public/images/types/` is empty. Seed still points most types at `/images/types/...`, but the result screen loads `/images/results/{type}.webp`.
 - Share cards print the site URL. Update all six WebP files if the public domain changes.
 
 The current file inventory is in [`ASSETS.md`](./ASSETS.md).

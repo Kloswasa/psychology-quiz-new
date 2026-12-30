@@ -20,7 +20,7 @@ const travelerTypes: Array<{
     title: 'The Action Adventurer',
     description:
       'You thrive in the outdoors and seek hands-on experiences that challenge and energize you.',
-    imageUrl: '/images/types/REALISTIC.png',
+    imageUrl: '/images/results/realistic.webp',
     shareImageUrl: '/images/share/the_action_adventurer.webp',
     destinations: [
       {
@@ -104,7 +104,7 @@ const travelerTypes: Array<{
     title: 'The Curious Investigator',
     description:
       'Curious and analytical, you love destinations rich with history, science, and discovery.',
-    imageUrl: '/images/types/INVESTIGATIVE.png',
+    imageUrl: '/images/results/investigative.webp',
     shareImageUrl: '/images/share/the_curious_investigator.webp',
     destinations: [
     
@@ -189,7 +189,7 @@ const travelerTypes: Array<{
     title: 'The Inspiration Seeker',
     description:
       'You seek expressive, unique, and inspirational places—art, design, and creative scenes.',
-    imageUrl: '/images/types/ARTISTIC.png',
+    imageUrl: '/images/results/artistic.webp',
     shareImageUrl: '/images/share/the_inspiration_seeker.webp',
     destinations: [
       {
@@ -255,7 +255,7 @@ const travelerTypes: Array<{
     title: 'The Warm Companion',
     description:
       'You enjoy meeting people, group activities, and immersive local experiences.',
-    imageUrl: '/images/types/SOCIAL.png',
+    imageUrl: '/images/results/social.webp',
     shareImageUrl: '/images/share/the_warm_companion.webp',
     destinations: [
       
@@ -388,7 +388,7 @@ const travelerTypes: Array<{
     title: 'The Planned Traveler',
     description:
       'You appreciate organized trips, efficient schedules, and reliable comforts.',
-    imageUrl: '/images/types/CONVENTIONAL.png',
+    imageUrl: '/images/results/conventional.webp',
     shareImageUrl: '/images/share/planned_traveler.webp',
     destinations: [
       {

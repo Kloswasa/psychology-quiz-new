@@ -63,7 +63,7 @@ Exact paths live in `prisma/seed.ts`. Files are grouped by personality type.
 | `hunter-valley-hot-air-balloon.webp` | |
 | `wollongong-skydiving.jpeg` | |
 | `sydney-harbour-bridgeclimb.webp` | |
-| `grand-canyon-walking-track.webp` | Seed uses this file. `grand-canyon-walking-track.jpg` is an unused duplicate. |
+| `grand-canyon-walking-track.webp` | |
 
 ### Investigative — The Curious Investigator
 
@@ -129,20 +129,3 @@ Exact paths live in `prisma/seed.ts`. Files are grouped by personality type.
 | `sydney-attractions-combo-pass.webp` | |
 | `melbourne-zoo-general-admission-ticket.webp` | |
 | `australian-national-maritime-museum-ticket.webp` | |
-
-### Unused files still in this folder
-
-These files are on disk and are not referenced by the current seed:
-
-- `essential-melbourne-walking-tour.webp`
-- `grand-canyon-walking-track.jpg`
-- `great-ocean-road-grampians-3d2n.webp`
-- `hunter-valley-broken-bay-pearl-3d2n.webp`
-- `luna-park-melbourne.webp`
-- `manly-cove-kayak-tour.webp`
-- `ngv-winter-masterpieces-2025.jpeg`
-- `paint-and-sip-sydney-tower-eye.jpeg`
-- `phillip-island-thundercat-boat-tour.jpeg`
-- `stefano-marvello-cooking-class.jpeg`
-- `sydney-1-day-tour.webp`
-- `sydney-walking-tour.jpeg`

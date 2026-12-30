@@ -85,18 +85,16 @@ Preloaded on the quiz page and shown while the result is calculated:
 
 ### 5.3 Seed `imageUrl` for traveler types
 
-`prisma/seed.ts` stores these paths on `TravelerType.imageUrl`. The result screen prefers `results/{type}.webp`, so missing `types/` files do not break the current result hero.
+`prisma/seed.ts` stores these paths on `TravelerType.imageUrl`. The result screen loads `results/{type}.webp`. Keep seed `imageUrl` aligned with those files.
 
-| RIASEC | Seed `imageUrl` | File on disk |
-|--------|-----------------|--------------|
-| Realistic | `/images/types/REALISTIC.png` | `types/` is empty |
-| Investigative | `/images/types/INVESTIGATIVE.png` | `types/` is empty |
-| Artistic | `/images/types/ARTISTIC.png` | `types/` is empty |
-| Social | `/images/types/SOCIAL.png` | `types/` is empty |
-| Enterprising | `/images/results/enterprising.webp` | Present |
-| Conventional | `/images/types/CONVENTIONAL.png` | `types/` is empty |
-
-If you add files under `types/`, keep seed paths aligned. The result UI still keys off `results/{type}.webp`.
+| RIASEC | Seed `imageUrl` |
+|--------|-----------------|
+| Realistic | `/images/results/realistic.webp` |
+| Investigative | `/images/results/investigative.webp` |
+| Artistic | `/images/results/artistic.webp` |
+| Social | `/images/results/social.webp` |
+| Enterprising | `/images/results/enterprising.webp` |
+| Conventional | `/images/results/conventional.webp` |
 
 ### 5.4 Share images (one per type)
 
@@ -197,18 +195,6 @@ Do not number files by personality slot (`r-1.webp`, `i-2.webp`). Adding, removi
 | `destinations/yarra-river-2-hour-guided-canoe-nature-tour.webp` | Social |
 | `destinations/yarra-valley-wine-tour.webp` | Investigative |
 | `destinations/wildlife-wonders-dawn-tour.webp` | Investigative (commented) |
-| `destinations/essential-melbourne-walking-tour.webp` | Unused; not in current seed |
-| `destinations/grand-canyon-walking-track.jpg` | Unused duplicate; seed uses the `.webp` |
-| `destinations/great-ocean-road-grampians-3d2n.webp` | Unused; not in current seed |
-| `destinations/hunter-valley-broken-bay-pearl-3d2n.webp` | Unused; not in current seed |
-| `destinations/luna-park-melbourne.webp` | Unused; not in current seed |
-| `destinations/manly-cove-kayak-tour.webp` | Unused; not in current seed |
-| `destinations/ngv-winter-masterpieces-2025.jpeg` | Unused; not in current seed |
-| `destinations/paint-and-sip-sydney-tower-eye.jpeg` | Unused; not in current seed |
-| `destinations/phillip-island-thundercat-boat-tour.jpeg` | Unused; not in current seed |
-| `destinations/stefano-marvello-cooking-class.jpeg` | Unused; not in current seed |
-| `destinations/sydney-1-day-tour.webp` | Unused; not in current seed |
-| `destinations/sydney-walking-tour.jpeg` | Unused; not in current seed |
 
 Exact paths are in `prisma/seed.ts`. Keep this list in sync when adding or removing destinations.
 
