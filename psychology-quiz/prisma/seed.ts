@@ -211,7 +211,7 @@ const travelerTypes: Array<{
         imageUrl: '/images/destinations/legoland-discovery-centre-melbourne.webp',
       },
       {
-        name: "2025 Great Opera Hits at the Sydney Opera House | Sydney",
+        name: "2026 Great Opera Hits at the Sydney Opera House | Sydney",
         reason: "A highlight show at an iconic venue — great if you want a cultural night out in Sydney",
         url: "https://kkday.sjv.io/9VVJx5",
         imageUrl: '/images/destinations/sydney-opera-house-great-opera-hits.jpeg',
