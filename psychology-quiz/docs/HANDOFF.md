@@ -65,16 +65,16 @@ Result URLs look like `/result?type=REALISTIC`. Shared links depend on that quer
 
   | RIASEC | Title in seed |
   |--------|----------------|
-  | Realistic | The Adventure Seeker |
-  | Investigative | The Cultural Explorer |
-  | Artistic | The Creative Wanderer |
-  | Social | The Connection Traveler |
+  | Realistic | The Action Adventurer |
+  | Investigative | The Curious Investigator |
+  | Artistic | The Inspiration Seeker |
+  | Social | The Warm Companion |
   | Enterprising | The Opportunistic Adventurer |
   | Conventional | The Planned Traveler |
 
 - **Mobile-first:** Viewport is locked (`maximumScale: 1`, `userScalable: false`). Safe-area insets are used (`pb-safe`, `env(safe-area-inset-bottom)`).
 - **Background audio:** `public/sounds/main-bg.mp3` starts after the first interaction on Home and continues across routes. Per-question clips are `/sounds/question-1.mp3` … `/sounds/question-5.mp3`. Questions 6–10 have no spoken clips. The sound toggle is already in the UI (`SoundToggleButton.tsx`).
-- **Share cards:** One WebP per type in `public/images/share/`. These images include a QR code. If the public domain changes, replace all six files.
+- **Share cards:** One WebP per type in `public/images/share/`. Each card prints the site URL at the bottom (currently `psychology-quiz-new.vercel.app`). If the public domain changes, replace all six files.
 
 ### Share behavior (as implemented)
 
@@ -151,7 +151,7 @@ If the company wants non-technical editing, plan a CMS or admin UI (future work)
 - **Partner links:** Seed data includes third-party URLs (for example KKday). The company owns link validation, affiliate tagging, and legal/compliance.
 - **Destination recommendations:** Use [`DESTINATIONS.md`](./DESTINATIONS.md) when asking a person or another AI for new Sydney or Melbourne picks. It locks personality matching, KKday vs official links, live-check rules, and the output format.
 - **Destination images:** Name card photos after the destination, for example `public/images/destinations/bondi-beach-surf-lesson.webp`, and set seed `imageUrl` to that path. Do not number files by personality slot. Team steps: [`public/images/destinations/README.md`](../public/images/destinations/README.md).
-- **Share QR:** The live URL is baked into the share PNGs. Domain changes require new share images.
+- **Share URL:** The live URL is printed on the share images. Domain changes require new share images.
 
 ---
 
@@ -191,7 +191,7 @@ The app’s build script currently runs database steps (`prisma migrate deploy` 
 
 - Seeding on every deploy reloads content from `prisma/seed.ts`.
 - Decide whether seed runs only on first provision, or becomes a controlled content-publish step.
-- Share-card images include a QR code. If the public domain changes, replace the six files in `public/images/share/`.
+- Share-card images print the site URL. If the public domain changes, replace the six files in `public/images/share/`.
 
 ---
 
@@ -210,7 +210,7 @@ Functional:
 - [ ] Three destination cards appear; links open (with tracking if required)
 - [ ] Save downloads the share image
 - [ ] Share works on iOS/Android/desktop (native share or copy-link fallback)
-- [ ] Share-card QR opens the live site
+- [ ] Share-card printed URL matches the live site
 
 Media:
 
@@ -232,7 +232,7 @@ Performance and stability:
 2. Confirm assets in [`ASSETS.md`](./ASSETS.md). Questions 6–10 have no spoken clips.
 3. Review copy and partner links in `prisma/seed.ts`. Add affiliate/tracking parameters if required.
 4. Configure production (Vercel root directory `psychology-quiz`), add analytics/error tracking, and set an absolute site URL for Open Graph.
-5. If the public domain changes, regenerate the six share-card QR images.
+5. If the public domain changes, replace the six share-card images so the printed URL matches.
 6. Optional: split seed out of `npm run build`, add tests/CI, and plan a CMS if non-developers need to edit copy.
 
 ---

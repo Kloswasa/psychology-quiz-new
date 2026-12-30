@@ -17,11 +17,11 @@ const travelerTypes: Array<{
 }> = [
   {
     riasecType: 'REALISTIC',
-    title: 'The Adventure Seeker',
+    title: 'The Action Adventurer',
     description:
       'You thrive in the outdoors and seek hands-on experiences that challenge and energize you.',
     imageUrl: '/images/types/REALISTIC.png',
-    shareImageUrl: '/images/share/adventure_seeker.webp',
+    shareImageUrl: '/images/share/the_action_adventurer.webp',
     destinations: [
       {
         name: "Old Melbourne Ghost Tour",
@@ -101,11 +101,11 @@ const travelerTypes: Array<{
   },
   {
     riasecType: 'INVESTIGATIVE',
-    title: 'The Cultural Explorer',
+    title: 'The Curious Investigator',
     description:
       'Curious and analytical, you love destinations rich with history, science, and discovery.',
     imageUrl: '/images/types/INVESTIGATIVE.png',
-    shareImageUrl: '/images/share/cultural_explorer.webp',
+    shareImageUrl: '/images/share/the_curious_investigator.webp',
     destinations: [
     
       {
@@ -186,11 +186,11 @@ const travelerTypes: Array<{
   },
   {
     riasecType: 'ARTISTIC',
-    title: 'The Creative Wanderer',
+    title: 'The Inspiration Seeker',
     description:
       'You seek expressive, unique, and inspirational places—art, design, and creative scenes.',
     imageUrl: '/images/types/ARTISTIC.png',
-    shareImageUrl: '/images/share/creative_wanderer.webp',
+    shareImageUrl: '/images/share/the_inspiration_seeker.webp',
     destinations: [
       {
         name: "Fitzroy Market",
@@ -252,11 +252,11 @@ const travelerTypes: Array<{
   },
   {
     riasecType: 'SOCIAL',
-    title: 'The Connection Traveler',
+    title: 'The Warm Companion',
     description:
       'You enjoy meeting people, group activities, and immersive local experiences.',
     imageUrl: '/images/types/SOCIAL.png',
-    shareImageUrl: '/images/share/connection_traveler.webp',
+    shareImageUrl: '/images/share/the_warm_companion.webp',
     destinations: [
       
       {

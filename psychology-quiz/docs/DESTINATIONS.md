@@ -68,10 +68,10 @@ Rules:
 10. If a candidate fails verification, replace it. Do not keep a broken link.
 
 Personalities:
-- REALISTIC / The Adventure Seeker: hands-on outdoor or adrenaline
-- INVESTIGATIVE / The Cultural Explorer: history, science, First Nations, discovery
-- ARTISTIC / The Creative Wanderer: art, design, performance, street art
-- SOCIAL / The Connection Traveler: group activity, meeting people, and/or family and kids friendly
+- REALISTIC / The Action Adventurer: hands-on outdoor or adrenaline
+- INVESTIGATIVE / The Curious Investigator: history, science, First Nations, discovery
+- ARTISTIC / The Inspiration Seeker: art, design, performance, street art
+- SOCIAL / The Warm Companion: group activity, meeting people, and/or family and kids friendly
 - ENTERPRISING / The Opportunistic Adventurer: premium, curated, flair, Limited Edition Events
 - CONVENTIONAL / The Planned Traveler: timed, bundled, easy to follow, Predictable budget, Self-guided, Structured schedule
 ```
@@ -84,10 +84,10 @@ Use the seed titles and descriptions. Pick the strongest fit, not a generic city
 
 | RIASEC | Title | Description in seed | Must fit | Strong examples | Weak examples |
 |--------|-------|---------------------|----------|-----------------|---------------|
-| REALISTIC | The Adventure Seeker | Outdoors, hands-on, challenging | Physical activity or adrenaline | BridgeClimb, kayak, surf lesson, skydive | Museum ticket, hop-on hop-off bus |
-| INVESTIGATIVE | The Cultural Explorer | History, science, discovery | Learning, culture, First Nations, heritage | Opera House tour, Sovereign Hill, museum, cultural cruise | Dinner cruise, shopping market |
-| ARTISTIC | The Creative Wanderer | Art, design, creative scenes | Art, performance, design, street art | NGV, AGNSW, laneway art tour, opera concert | Zoo ticket, airport shuttle |
-| SOCIAL | The Connection Traveler | Meeting people, group activities | Shared group experience | Food tour, wildlife day tour, cooking class | Solo museum visit |
+| REALISTIC | The Action Adventurer | Outdoors, hands-on, challenging | Physical activity or adrenaline | BridgeClimb, kayak, surf lesson, skydive | Museum ticket, hop-on hop-off bus |
+| INVESTIGATIVE | The Curious Investigator | History, science, discovery | Learning, culture, First Nations, heritage | Opera House tour, Sovereign Hill, museum, cultural cruise | Dinner cruise, shopping market |
+| ARTISTIC | The Inspiration Seeker | Art, design, creative scenes | Art, performance, design, street art | NGV, AGNSW, laneway art tour, opera concert | Zoo ticket, airport shuttle |
+| SOCIAL | The Warm Companion | Meeting people, group activities | Shared group experience | Food tour, wildlife day tour, cooking class | Solo museum visit |
 | ENTERPRISING | The Opportunistic Adventurer | Premium, unique, curated | Higher-end or curated experience | Dinner cruise, wine tasting with lunch | Free gallery entry, public tram |
 | CONVENTIONAL | The Planned Traveler | Organized, efficient, reliable | Timed itinerary or bundled ticket | Hop-on hop-off, zoo + ferry, 3-day package | Unscheduled neighbourhood wander |
 
@@ -153,10 +153,10 @@ Return this table:
 
 | Personality | Destination | Why it fits | URL | Status |
 |---|---|---|---|---|
-| Adventure Seeker (Realistic) | | | | Live |
-| Cultural Explorer (Investigative) | | | | Live |
-| Creative Wanderer (Artistic) | | | | Live |
-| Connection Traveler (Social) | | | | Live |
+| Action Adventurer (Realistic) | | | | Live |
+| Curious Investigator (Investigative) | | | | Live |
+| Inspiration Seeker (Artistic) | | | | Live |
+| Warm Companion (Social) | | | | Live |
 | Opportunistic Adventurer (Enterprising) | | | | Live |
 | Planned Traveler (Conventional) | | | | Live |
 
@@ -171,7 +171,7 @@ Then return JSON for each type:
   "recommendations": [
     {
       "riasecType": "REALISTIC",
-      "title": "The Adventure Seeker",
+      "title": "The Action Adventurer",
       "destination": {
         "name": "Sydney Harbour BridgeClimb",
         "reason": "Guided climb to the summit, 134 m above the harbour",
@@ -201,10 +201,10 @@ These sets were checked on **27 Dec 2026**. Re-verify before publishing. They sh
 
 | Personality | Destination | URL |
 |---|---|---|
-| Adventure Seeker | Sydney Harbour BridgeClimb | https://www.bridgeclimb.com/ |
-| Cultural Explorer | Tribal Warrior Aboriginal Cultural Cruise | https://www.tribalwarrior.org/cultural-cruises |
-| Creative Wanderer | Art Gallery of NSW | https://www.artgallery.nsw.gov.au/ |
-| Connection Traveler | Secret Food Tours Sydney | https://www.secretfoodtours.com/sydney/food-tours-sydney/ |
+| Action Adventurer | Sydney Harbour BridgeClimb | https://www.bridgeclimb.com/ |
+| Curious Investigator | Tribal Warrior Aboriginal Cultural Cruise | https://www.tribalwarrior.org/cultural-cruises |
+| Inspiration Seeker | Art Gallery of NSW | https://www.artgallery.nsw.gov.au/ |
+| Warm Companion | Secret Food Tours Sydney | https://www.secretfoodtours.com/sydney/food-tours-sydney/ |
 | Opportunistic Adventurer | Captain Cook sunset dinner cruise | https://www.captaincook.com.au/dining-experiences/sunset-sydney-harbour-dinner-cruise/ |
 | Planned Traveler | Big Bus Sydney | https://www.bigbustours.com/en/sydney/sydney-bus-tours |
 
@@ -212,10 +212,10 @@ These sets were checked on **27 Dec 2026**. Re-verify before publishing. They sh
 
 | Personality | Destination | URL |
 |---|---|---|
-| Adventure Seeker | Sydney Harbour BridgeClimb | https://www.kkday.com/en-au/product/579427 |
-| Cultural Explorer | Aboriginal Cultural Cruise & Clark Island | https://www.kkday.com/en-au/product/926521 |
-| Creative Wanderer | 2026 Great Opera Hits | https://www.kkday.com/en-au/product/20293 |
-| Connection Traveler | Marrickville Munch food tour | https://www.kkday.com/en-au/product/270349 |
+| Action Adventurer | Sydney Harbour BridgeClimb | https://www.kkday.com/en-au/product/579427 |
+| Curious Investigator | Aboriginal Cultural Cruise & Clark Island | https://www.kkday.com/en-au/product/926521 |
+| Inspiration Seeker | 2026 Great Opera Hits | https://www.kkday.com/en-au/product/20293 |
+| Warm Companion | Marrickville Munch food tour | https://www.kkday.com/en-au/product/270349 |
 | Opportunistic Adventurer | Captain Cook sunset dinner cruise | https://www.kkday.com/en-au/product/121684-sydney-harbour-sunset-dinner-cruise |
 | Planned Traveler | Taronga Zoo + harbour ferry | https://www.kkday.com/en-au/product/136112-taronga-zoo-harbour-hopper-ferry-ticket-sydney |
 
@@ -223,10 +223,10 @@ These sets were checked on **27 Dec 2026**. Re-verify before publishing. They sh
 
 | Personality | Destination | URL |
 |---|---|---|
-| Adventure Seeker | Kayak Melbourne Moonlight Kayak Tour | https://www.kayakmelbourne.com.au/tours/moonlight-kayak-tour/ |
-| Cultural Explorer | Melbourne Museum and Bunjilaka First Peoples | https://museumsvictoria.com.au/bunjilaka/whats-on/first-peoples/ |
-| Creative Wanderer | NGV Triennial 2026 | https://www.ngv.vic.gov.au/triennial-2026/home/ |
-| Connection Traveler | Secret Food Tours Melbourne | https://www.secretfoodtours.com/melbourne/food-tours-melbourne/ |
+| Action Adventurer | Kayak Melbourne Moonlight Kayak Tour | https://www.kayakmelbourne.com.au/tours/moonlight-kayak-tour/ |
+| Curious Investigator | Melbourne Museum and Bunjilaka First Peoples | https://museumsvictoria.com.au/bunjilaka/whats-on/first-peoples/ |
+| Inspiration Seeker | NGV Triennial 2026 | https://www.ngv.vic.gov.au/triennial-2026/home/ |
+| Warm Companion | Secret Food Tours Melbourne | https://www.secretfoodtours.com/melbourne/food-tours-melbourne/ |
 | Opportunistic Adventurer | Spirit of Melbourne dinner cruise | https://melbournedinnercruises.com.au/ |
 | Planned Traveler | The Skippy Bus | https://theskippybus.com.au/ |
 
@@ -234,10 +234,10 @@ These sets were checked on **27 Dec 2026**. Re-verify before publishing. They sh
 
 | Personality | Destination | URL |
 |---|---|---|
-| Adventure Seeker | Great Ocean Road Skydiving | https://www.kkday.com/en-au/product/136533 |
-| Cultural Explorer | Sovereign Hill Entry Ticket | https://www.kkday.com/en-au/product/24068-sovereign-hill-ticket-melbourne |
-| Creative Wanderer | Art, Laneway, Arcade and Culture Tour | https://www.kkday.com/en/product/926890 |
-| Connection Traveler | Phillip Island Penguin Parade & Moonlit Sanctuary | https://www.kkday.com/en-au/product/138064-philip-island-penguin-parade-moonlit-sanctuary-wildlife-park-day-tour-melbourne |
+| Action Adventurer | Great Ocean Road Skydiving | https://www.kkday.com/en-au/product/136533 |
+| Curious Investigator | Sovereign Hill Entry Ticket | https://www.kkday.com/en-au/product/24068-sovereign-hill-ticket-melbourne |
+| Inspiration Seeker | Art, Laneway, Arcade and Culture Tour | https://www.kkday.com/en/product/926890 |
+| Warm Companion | Phillip Island Penguin Parade & Moonlit Sanctuary | https://www.kkday.com/en-au/product/138064-philip-island-penguin-parade-moonlit-sanctuary-wildlife-park-day-tour-melbourne |
 | Opportunistic Adventurer | Yarra Valley Wine Tour | https://www.kkday.com/en-au/product/129771-yarra-valley-wine-tour-from-melbourne-victoria |
 | Planned Traveler | Great Ocean Road, Penguin Parade & Free City 3-Day Tour | https://www.kkday.com/en-au/product/268898 |
 

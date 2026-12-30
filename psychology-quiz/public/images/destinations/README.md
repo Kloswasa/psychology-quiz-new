@@ -50,7 +50,7 @@ The result page reads `imageUrl` from the database. Changing the file or seed wi
 
 Exact paths live in `prisma/seed.ts`. Files are grouped by personality type.
 
-### Realistic — The Adventure Seeker
+### Realistic — The Action Adventurer
 
 | File | Notes |
 |------|--------|
@@ -66,7 +66,7 @@ Exact paths live in `prisma/seed.ts`. Files are grouped by personality type.
 | `manly-cove-kayak-tour.webp` | Removed from current seed; still used by live DB until republish |
 | `phillip-island-thundercat-boat-tour.jpeg` | Removed from current seed; still used by live DB until republish |
 
-### Investigative — The Cultural Explorer
+### Investigative — The Curious Investigator
 
 | File | Notes |
 |------|--------|
@@ -81,7 +81,7 @@ Exact paths live in `prisma/seed.ts`. Files are grouped by personality type.
 | `melbourne-tram-museum.jpeg` | |
 | `tribal-warrior-aboriginal-cultural-cruise.webp` | |
 
-### Artistic — The Creative Wanderer
+### Artistic — The Inspiration Seeker
 
 | File | Notes |
 |------|--------|
@@ -93,7 +93,7 @@ Exact paths live in `prisma/seed.ts`. Files are grouped by personality type.
 | `sydney-opera-house-great-opera-hits.jpeg` | |
 | `agnsw-mca-seasonal-exhibitions.webp` | |
 
-### Social — The Connection Traveler
+### Social — The Warm Companion
 
 | File | Notes |
 |------|--------|

@@ -110,14 +110,14 @@ If you add files under `types/`, keep seed paths aligned. The result UI still ke
 
 ### 5.4 Share images (one per type)
 
-These WebP files include a QR code. Replace all six if the public URL changes.
+These WebP files print the site URL at the bottom (currently `psychology-quiz-new.vercel.app`). Replace all six if the public URL changes.
 
 | Path | Seed / type |
 |------|-------------|
-| `share/adventure_seeker.webp` | Realistic — The Adventure Seeker |
-| `share/cultural_explorer.webp` | Investigative — The Cultural Explorer |
-| `share/creative_wanderer.webp` | Artistic — The Creative Wanderer |
-| `share/connection_traveler.webp` | Social — The Connection Traveler |
+| `share/the_action_adventurer.webp` | Realistic — The Action Adventurer |
+| `share/the_curious_investigator.webp` | Investigative — The Curious Investigator |
+| `share/the_inspiration_seeker.webp` | Artistic — The Inspiration Seeker |
+| `share/the_warm_companion.webp` | Social — The Warm Companion |
 | `share/opportunistic_adventurer.webp` | Enterprising — The Opportunistic Adventurer |
 | `share/planned_traveler.webp` | Conventional — The Planned Traveler |
 
@@ -220,7 +220,7 @@ Exact paths are in `prisma/seed.ts`. Keep this list in sync when adding or remov
 - [ ] Intro files listed in section 3 that the UI references
 - [ ] Result heroes: `public/images/results/{type}.webp` for all six types
 - [ ] Result loading art: `quiz-loading.gif` and `result-{TYPE}.webp`
-- [ ] Share images: all six `public/images/share/*.webp`, QR pointing at the live URL
+- [ ] Share images: all six `public/images/share/*.webp`, printed URL matching the live site
 - [ ] Quiz backgrounds: `question1-bg.webp` … `question10-bg.webp`
 - [ ] Answer images for Q6, Q9, Q10, including `.webp` stills for GIF questions
 - [ ] Destination images referenced in seed

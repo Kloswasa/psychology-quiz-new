@@ -187,10 +187,10 @@ Until that split is in place, use a **separate database for Preview** so preview
 
 ### 5.4 Custom domain and share cards
 
-Share images in `public/images/share/` include a QR code (last updated in commit `update qr code`). If the public URL or domain changes:
+Share images in `public/images/share/` print the site URL at the bottom (currently `psychology-quiz-new.vercel.app`). If the public URL or domain changes:
 
-1. Generate a new QR code for the live URL.
-2. Replace all six share images.
+1. Update the printed URL on all six share images.
+2. Replace the files in `public/images/share/`.
 3. Redeploy.
 
 Result pages already set Open Graph and Twitter metadata from the traveler type. For reliable social previews, set the production site URL as the metadata base in `app/layout.tsx` (or equivalent) so image URLs are absolute.
@@ -290,7 +290,7 @@ Static files are served from `psychology-quiz/public/`. After replacing a file, 
 | Destination photos | `public/images/destinations/` | Slug filenames must match seed `imageUrl`s. See `public/images/destinations/README.md` |
 | Result heroes | `public/images/results/{type}.webp` | Result UI loads these by type |
 | Result loading art | `public/images/results/result-{TYPE}.webp`, `quiz-loading.gif` | Preloaded during the quiz |
-| Share cards | `public/images/share/*.webp` | Include QR; update if the domain changes |
+| Share cards | `public/images/share/*.webp` | Print the site URL; update if the domain changes |
 | Background music | `public/sounds/main-bg.mp3` | Starts after first tap on Home |
 | Per-question audio | `public/sounds/question-N.mp3` | Quiz plays `question-1` … `question-5` |
 
@@ -300,7 +300,7 @@ Known gaps to be aware of:
 
 - `public/sounds/` has `question-1.mp3` through `question-5.mp3`. Questions 6–10 have no spoken clips.
 - `public/images/types/` is empty. Seed still points most types at `/images/types/...`, but the result screen loads `/images/results/{type}.webp`.
-- Share cards include a QR code. Update all six PNGs if the public domain changes.
+- Share cards print the site URL. Update all six WebP files if the public domain changes.
 
 The current file inventory is in [`ASSETS.md`](./ASSETS.md).
 
@@ -380,8 +380,8 @@ They do **not** need a committed `.env`. They copy `.env.example` locally.
 | Home loads, quiz stuck on “Loading questions…” | `/api/questions` failed | Check runtime `DATABASE_URL`, migrations, and that seed has been run |
 | Result page says “Result not found” | Type missing in DB, or bad `?type=` | Re-seed; confirm URL uses `REALISTIC` etc. |
 | Broken images | Path in seed/code does not match `public/` | Compare seed paths with files on disk |
-| Share preview has no image | Relative OG image URL, or crawler cannot reach the site | Use an absolute production URL; confirm share PNGs exist |
-| QR on share card goes to the wrong site | Domain changed after share images were made | Replace the six share images |
+| Share preview has no image | Relative OG image URL, or crawler cannot reach the site | Use an absolute production URL; confirm share images exist |
+| Printed URL on share card is wrong | Domain changed after share images were made | Replace the six share images |
 | Audio missing on later questions | Questions 6–10 have no spoken clips | Expected. Add files and include those question numbers in `QUESTIONS_WITH_AUDIO` if they should speak |
 | Preview deploy changed live quiz copy | Preview used the production DB and seed-on-build | Separate preview DB; stop seeding on every build |
 | `prisma` / seed cannot find env | `.env` not in `psychology-quiz/` | Put `.env` next to `prisma/schema.prisma` |
@@ -403,9 +403,9 @@ Before calling a deploy done:
 - [ ] Destination links open
 - [ ] Save downloads the share image
 - [ ] Share works on iOS and Android (native share or copy-link fallback)
-- [ ] Share-card QR opens the live URL
+- [ ] Share-card printed URL matches the live URL
 - [ ] Sound toggle works on home, intro, quiz, and result
-- [ ] HTTPS custom domain (if used) matches the QR and any printed materials
+- [ ] HTTPS custom domain (if used) matches the printed URL on the share cards
 - [ ] `.env` is not in git
 
 Recommended follow-ups the current repo does not include:
@@ -430,6 +430,6 @@ Recommended follow-ups the current repo does not include:
 | Theme colors and fonts | Code change | `lib/types.ts`, `app/layout.tsx`, `app/globals.css` |
 | Database schema | Prisma migration | `prisma/schema.prisma` |
 | Secrets | Host env only | `DATABASE_URL` |
-| Domain / QR | DNS + share images | Host settings, `public/images/share/` |
+| Domain / printed share URL | DNS + share images | Host settings, `public/images/share/` |
 
 Keep this document updated when the deploy pipeline, env vars, or content workflow changes.
